@@ -48,8 +48,9 @@ The exact bundle behind each edition here — filename, size and SHA-256 — is 
 [`docs/PROVENANCE.md`](docs/PROVENANCE.md).
 
 **In practice:** free for essentially every personal, commercial, governmental, digital,
-media, web, and software use — worldwide. The **only** restriction is the physical
-**print‑for‑commercial‑sale** trade of muṣḥafs, which is reserved to the Complex.
+media, web, and software use — worldwide. The **only** restriction concerns physical
+muṣḥafs in Saudi Arabia: **printing them inside the Kingdom** anywhere other than the
+Complex, and **importing them into the Kingdom for commercial sale**, are prohibited.
 Source: <https://qurancomplex.gov.sa>.
 
 ### 2.2 Libyan Ministry of Endowments (Awqāf) — the Libyan Qālūn edition
