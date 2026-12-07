@@ -4,9 +4,6 @@
 
 **Vector Mushaf pages in SVG, with the position of every ayah mapped on the page.**
 
-<a href="https://quran.ws/blocks/quran-svg"><img alt="See it work" src="https://img.shields.io/badge/See_it_work-15705D?style=for-the-badge&labelColor=102F29"></a>
-<a href="https://quran.ws/docs/reference/quran-svg"><img alt="Documentation" src="https://img.shields.io/badge/Documentation-102F29?style=for-the-badge&labelColor=102F29"></a>
-
 </div>
 
 Use it when you want to display printed Mushaf pages in a website or application and make individual ayahs selectable or connect them to recitation, Tafsir, and other features.
@@ -52,19 +49,6 @@ A folder is written once and never rewritten, so every file is served
 sha256. `https://cdn.quran.ws/svg/pages/latest.json` names the current version.
 
 The CDN mirrors the GitHub release, which remains the canonical artifact.
-
-## Where the documentation is
-
-Everything about using it lives on the site. This repository is the source.
-
-| | |
-|---|---|
-| **Overview and demo** | [quran.ws/blocks/quran-svg](https://quran.ws/blocks/quran-svg) |
-| **Reference** | [quran.ws/docs/reference/quran-svg](https://quran.ws/docs/reference/quran-svg) |
-| **Display a complete Muṣḥaf page** | [quran.ws/docs/build/display-page](https://quran.ws/docs/build/display-page) |
-| **Highlight an ayah** | [quran.ws/docs/build/highlight-ayah](https://quran.ws/docs/build/highlight-ayah) |
-| **Work offline** | [quran.ws/docs/build/offline](https://quran.ws/docs/build/offline) |
-| **Licensing in full** | [quran.ws/docs/reference/licensing](https://quran.ws/docs/reference/licensing) |
 
 ## What is in here
 
