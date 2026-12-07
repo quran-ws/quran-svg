@@ -73,4 +73,4 @@ Every riwayah has the same three directories under `mushafs/<riwayah>/kfqc/`:
 Five riwāyāt ship: `douri`, `hafs`, `qalon`, `shubah`, `warsh`. Their page
 numbering is **not** interchangeable, and neither are their ayah numbers — an
 ayah's page in one is not its page in another. See
-[quran.ws/docs/concepts/ayah-counting](https://quran.ws/docs/concepts/ayah-counting).
+[qiraat-ayah-map](https://github.com/quran-ws/qiraat-ayah-map).
