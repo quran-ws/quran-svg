@@ -46,7 +46,11 @@ cdn_put() {
     *.wasm) type=application/wasm ;;
     *)      type=application/octet-stream ;;
   esac
+  # R2 answers the odd PUT with a transient 500. One such reply on 2026-09-15 aborted the
+  # v1.1.1 upload before manifest.json and latest.json were written, and left a page out.
+  # A PUT of the same bytes to the same key is idempotent, so retry it.
   code=$(curl -sS -o /dev/null -w '%{http_code}' -X PUT \
+    --retry 5 --retry-delay 2 --retry-all-errors \
     --aws-sigv4 "aws:amz:auto:s3" --user "$R2_ACCESS_KEY_ID:$R2_SECRET_ACCESS_KEY" \
     -H "Content-Type: $type" -H "Cache-Control: $cache" \
     --data-binary "@$file" "$ENDPOINT/$BUCKET/$key")
