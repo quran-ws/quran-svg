@@ -60,15 +60,35 @@ git clone https://github.com/quran-ws/quran-svg.git
 5.29 GiB, plus the working tree on top. Worth it to work *on* this repository,
 not to read from it.
 
+## From the CDN
+
+Releases are mirrored to `cdn.quran.ws` under versioned URLs:
+
+```
+https://cdn.quran.ws/svg/pages/v2.0.0/manifest.json
+https://cdn.quran.ws/svg/pages/v2.0.0/<mushaf>/001.svg
+https://cdn.quran.ws/svg/pages/v2.0.0/<mushaf>/001.json
+```
+
+`manifest.json` lists each file with its size and sha256.
+`https://cdn.quran.ws/svg/pages/latest.json` names the current version. A version folder is
+written once and never changed, so every file is served `Cache-Control: immutable`. The CDN
+compresses with zstd, brotli or gzip for each client. The GitHub release is the canonical copy.
+
+Up to v1.2.0 the names had no year: `hafs-kfqc` is now `hafs-kfqc-1441`, `hafs-1405` is now
+`hafs-kfqc-1405`, and so on. The URLs of those versions still work.
+
 ## What is where
 
-Every muṣḥaf has the same three directories under `mushafs/<riwayah>/<print>/`:
+Every muṣḥaf has the same files under `mushafs/<riwayah>/<print>/`:
 
-| | |
+| File | What it holds |
 |---|---|
-| `svg/` | one SVG per page |
-| `svg-br/` | the same pages, Brotli-compressed |
-| `json/` | the ayah polygon layer — [`FORMAT.md`](FORMAT.md) |
+| `svg/001.svg` | a page, with one `ayahPolygon` path for each ayah |
+| `svg/106-surah4.svg` | one surah of a page that holds two or more |
+| `svg-br/` | the same SVG files, compressed with Brotli |
+| `json/001.json` | the ayahs of the page: surah, ayah, polygon, and the centre of the ayah marker |
+| `json/surah.json`, `json/markers.json` | the surahs and the ayah markers of the whole mushaf |
 
 `<print>` is `kfqc-<year>`: the King Fahd Complex and the Hijri year of the
 edition. The [README](../README.md#mushafs) lists them all. Their page
