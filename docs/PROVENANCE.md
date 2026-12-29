@@ -1,6 +1,6 @@
 # Where the artwork came from
 
-Every muṣḥaf in `mushafs/` is traced from one Adobe Illustrator bundle published by
+Every muṣḥaf in a `kfqc` folder is traced from one Adobe Illustrator bundle published by
 the King Fahd Glorious Qur'an Printing Complex under the name *المصحف الرقمي —
 الملفات المصدرية* (Digital Mushaf master files). Each bundle holds exactly 604 `.ai`
 files, one per page, and each is the ancestor of one directory here.
@@ -15,6 +15,9 @@ files, one per page, and each is the ancestor of one directory here.
 
 The al-Dūrī bundle carries `Last-Modified: Tue, 08 Feb 2022 10:35:43 GMT` on the KFQC
 server and its pages are named `Douri-1443/001___douri__DM.ai` … `604___douri__DM.ai`.
+
+`mushafs/hafs/1405` does not come from such a bundle. See
+[hafs-1405](#hafs-1405).
 
 ## How to get them
 
@@ -50,6 +53,22 @@ ayah markers are redrawn — but the type itself is the same artwork.
 
 For the other four, only structure was checked: 604 `.ai` pages each, named for the
 matching riwāyah. Nobody has run a geometry diff on them.
+
+## hafs-1405
+
+The pages are the Madinah mushaf in the writing approved in 1405H, Hafs from
+Asim. Quran.ws traced them from a print scanned for this project. The word
+and ayah data behind the polygons come from the word bundle of
+[quran-svg-elements](https://github.com/quran-ws/quran-svg-elements), edition
+`hafs-1405`. The text and word numbering there come from
+[quran-text](https://github.com/quran-ws/quran-text).
+
+The polygons are built and checked with:
+
+```sh
+python3 tools/build_word_bundle_polygons.py <unpacked word bundle> mushafs/hafs/1405/json
+python3 tools/check_word_bundle_polygons.py <unpacked word bundle> mushafs/hafs/1405/json --self-test
+```
 
 ## What this file does not settle
 
