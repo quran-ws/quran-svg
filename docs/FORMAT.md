@@ -104,3 +104,22 @@ So a render that fits the `viewBox` puts the opening spread in a box three quart
 empty. If you are cropping or fitting a single page rather than laying out the full
 spread, measure it — the rendered `getBBox()`, or the union of that page's polygon
 bounding boxes — instead of trusting the declared box.
+
+## 4. hafs-1405
+
+`mushafs/hafs/1405` has the same JSON shape as the other muṣḥafs, with these
+differences.
+
+| subject | `hafs/1405` |
+|---|---|
+| SVG | No `ayahPolygon` paths. Sections 1 and 2 apply to the JSON only. Draw the polygons over the page, in `viewBox` units. |
+| `viewBox` | `0 0 345 550` on every page, pages 1 and 2 too. |
+| pages 1 and 2 | One point list per ayah. A line is as wide as its text. Where an ayah's two pieces do not touch, the ring joins them with a line of no width. |
+| pages 3 to 604 | One subpath per line the ayah occupies. A line is tiled from margin to margin. Surah name and basmalah lines have no polygon. |
+| a numeral at the start of a line | It belongs to the ayah it numbers. That ayah's polygon takes the numeral's part of the line. |
+| `x`, `y` | The centre of the ayah marker. |
+| per-surah files | `NNN-surahS.json` holds the same list as `NNN.json`. There are no per-surah SVG files. |
+| `surah.json` `headerPosition` | The centre of the surah name, in `viewBox` units from the top. |
+
+The page and line breaks are not those of `hafs/kfqc`. Do not use the polygons of
+one with the pages of the other.

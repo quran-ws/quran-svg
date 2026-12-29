@@ -15,7 +15,8 @@ Use it when you want to display printed Mushaf pages in a website or application
 | | |
 |---|---|
 | **Riwayat** | 5 |
-| **Ayah polygons** | 31,118 |
+| **Mushafs** | 6 |
+| **Ayah polygons** | 37,354 |
 | **Licence** | CC BY 4.0 for the metadata and polygon layer, MIT for `tools/`; attribution waived for use inside a product |
 
 ```sh
@@ -39,9 +40,9 @@ https://cdn.quran.ws/svg/pages/v1.1.1/hafs-kfqc/001.json   its ayah polygons
 ```
 
 Every mushaf in the release is published under its own edition folder:
-`douri-kfqc`, `hafs-kfqc`, `qalon-kfqc`, `shubah-kfqc` and `warsh-kfqc`. A
-page that holds two surahs also has a per-surah file beside it, such as
-`106-surah4.svg`. Only the raw `svg` set goes up, because the CDN negotiates
+`douri-kfqc`, `hafs-1405`, `hafs-kfqc`, `qalon-kfqc`, `shubah-kfqc` and
+`warsh-kfqc`. A page that holds two surahs also has a per-surah file beside it,
+such as `106-surah4.svg`. `hafs-1405` has the per-surah JSON files only. Only the raw `svg` set goes up, because the CDN negotiates
 zstd, brotli or gzip per client.
 
 A folder is written once and never rewritten, so every file is served
@@ -49,6 +50,23 @@ A folder is written once and never rewritten, so every file is served
 sha256. `https://cdn.quran.ws/svg/pages/latest.json` names the current version.
 
 The CDN mirrors the GitHub release, which remains the canonical artifact.
+
+## hafs-1405
+
+`hafs-1405` is the Madinah mushaf in its 1405H writing, Hafs from Asim. Quran.ws
+traced it from a print scanned for this project. It has 604 pages in one weight,
+Normal. It is not the Complex's own vector file.
+
+It differs from the other five mushafs:
+
+- the SVG pages hold no `ayahPolygon` paths. Draw the polygons from the JSON
+  files, in the units of the page's `viewBox`;
+- the ink is one colour. There is no page frame and no frame around a surah name.
+  The ayah marker is black;
+- there are no per-surah SVG files.
+
+Its line and page breaks are not those of `hafs-kfqc`. See
+[`docs/FORMAT.md`](docs/FORMAT.md#4-hafs-1405).
 
 ## What is in here
 

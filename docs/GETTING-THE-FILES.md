@@ -9,14 +9,14 @@ or one page. Three ways, cheapest first. Only the third needs `git` at all.
 curl -O https://raw.githubusercontent.com/quran-ws/quran-svg/main/mushafs/hafs/kfqc/svg/001.svg
 ```
 
-The path is `mushafs/<riwayah>/<edition>/svg/<page>.svg`, zero-padded to three
+The path is `mushafs/<riwayah>/<print>/svg/<page>.svg`, zero-padded to three
 digits. `svg-br/` beside it holds the same pages Brotli-compressed — 72 MB
 against 414 MB for Ḥafṣ — and `json/` holds the ayah polygon layer, which is
 what [`FORMAT.md`](FORMAT.md) describes.
 
 Pin a commit rather than `main` if you need the bytes to stay put. Releases
-also carry per-muṣḥaf archives — `<riwayah>-kfqc-svg.zip` and
-`<riwayah>-kfqc-svg-br.zip` — so a release tag is a pin too, and the cheapest
+also carry per-muṣḥaf archives — `<riwayah>-<print>-svg.zip` and
+`<riwayah>-<print>-svg-br.zip` — so a release tag is a pin too, and the cheapest
 way to take one muṣḥaf whole without `git`.
 
 ## One muṣḥaf
@@ -62,7 +62,7 @@ not to read from it.
 
 ## What is where
 
-Every riwayah has the same three directories under `mushafs/<riwayah>/kfqc/`:
+Every muṣḥaf has the same three directories under `mushafs/<riwayah>/<print>/`:
 
 | | |
 |---|---|
@@ -70,7 +70,8 @@ Every riwayah has the same three directories under `mushafs/<riwayah>/kfqc/`:
 | `svg-br/` | the same pages, Brotli-compressed |
 | `json/` | the ayah polygon layer — [`FORMAT.md`](FORMAT.md) |
 
-Five riwāyāt ship: `douri`, `hafs`, `qalon`, `shubah`, `warsh`. Their page
+Five riwāyāt ship: `douri`, `hafs`, `qalon`, `shubah`, `warsh`. Ḥafṣ has two
+prints, `kfqc` (1441H) and `1405` (the 1405H writing). Their page
 numbering is **not** interchangeable, and neither are their ayah numbers — an
 ayah's page in one is not its page in another. See
 [qiraat-ayah-map](https://github.com/quran-ws/qiraat-ayah-map).

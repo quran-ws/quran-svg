@@ -24,7 +24,11 @@ The mushaf pages are derived from the following publishers' editions. All rights
 original editions remain with their respective publishers.
 
 ### 2.1 King Fahd Glorious Qur'an Printing Complex (KFQC) — مجمع الملك فهد لطباعة المصحف الشريف
-Covers: `hafs/kfqc`, `warsh/kfqc`, `qalon/kfqc`, `douri/kfqc`, `shubah/kfqc`.
+Covers: `hafs/kfqc`, `hafs/1405`, `warsh/kfqc`, `qalon/kfqc`, `douri/kfqc`, `shubah/kfqc`.
+
+`hafs/1405` is the 1405H writing of the calligrapher Uthman Taha. Its outlines are
+not the Complex's own files: Quran.ws traced them from a print scanned for this
+project. The page design and the writing belong to the Complex.
 
 The Complex publishes a **complete free digital copy** of Muṣḥaf al‑Madinah (as Adobe
 Illustrator files, PDF, high‑quality images, and a TrueType font). Per the Complex's stated
