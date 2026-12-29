@@ -4,7 +4,7 @@ Three things about the polygon layer are not guessable from one page, and each o
 them is a bug a consumer only finds later. Every figure here was measured against
 this repository.
 
-## 1. The polygons are beneath the glyphs in four muṣḥafs and on top in Ḥafṣ
+## 1. The polygons are beneath the glyphs in four muṣḥafs and on top in the two Ḥafṣ prints
 
 In `svg/NNN.svg` the ayah polygons and the page glyphs are siblings at the root of
 the document, so which one receives a click is decided by document order alone.
@@ -12,13 +12,14 @@ That order is **not the same across muṣḥafs**:
 
 | Muṣḥaf | `ayahPolygon` paths | Painted | A click lands on |
 |---|---|---|---|
-| `hafs/kfqc` | **after** the glyphs | on top | the polygon |
-| `warsh/kfqc` | **before** the glyphs | beneath | the glyph |
-| `qalon/kfqc` | **before** the glyphs | beneath | the glyph |
-| `douri/kfqc` | **before** the glyphs | beneath | the glyph |
-| `shubah/kfqc` | **before** the glyphs | beneath | the glyph |
+| `hafs/kfqc-1441` | **after** the glyphs | on top | the polygon |
+| `hafs/kfqc-1405` | **after** the glyphs | on top | the polygon |
+| `warsh/kfqc-1442` | **before** the glyphs | beneath | the glyph |
+| `qalon/kfqc-1443` | **before** the glyphs | beneath | the glyph |
+| `douri/kfqc-1443` | **before** the glyphs | beneath | the glyph |
+| `shubah/kfqc-1443` | **before** the glyphs | beneath | the glyph |
 
-It is unanimous within each muṣḥaf — all 722 pages of each, no page interleaved.
+It is unanimous within each muṣḥaf: no page is interleaved.
 
 So **give the glyph paths `pointer-events: none`**:
 
@@ -86,40 +87,44 @@ into one ring. To draw the shape, keep the path data as it is.
 ## 3. On pages 1–2 the declared box is not the ink
 
 Every page declares a 345 × 550 `viewBox`, but the opening spread fills about a
-fifth of it. Measured union of each page's ayah polygons:
+fifth to a third of it. Measured union of each page's ayah polygons:
 
 | Muṣḥaf | page 1 | page 2 | page 3 |
 |---|---|---|---|
-| `hafs/kfqc` | 222 × 197 — 23.0% | 217 × 170 — 19.5% | 338 × 548 — 97.5% |
-| `warsh/kfqc` | 222 × 192 — 22.5% | 224 × 195 — 23.0% | 331 × 537 — 93.7% |
-| `qalon/kfqc` | 222 × 192 — 22.5% | 224 × 195 — 23.0% | 331 × 538 — 93.8% |
-| `douri/kfqc` | 225 × 178 — 21.0% | 223 × 177 — 20.8% | 338 × 546 — 97.3% |
-| `shubah/kfqc` | 222 × 197 — 23.0% | 217 × 170 — 19.5% | 338 × 548 — 97.6% |
+| `hafs/kfqc-1441` | 222 × 197 — 23.0% | 217 × 170 — 19.5% | 338 × 548 — 97.5% |
+| `hafs/kfqc-1405` | 238 × 237 — 29.8% | 225 × 204 — 24.2% | 344 × 508 — 92.2% |
+| `warsh/kfqc-1442` | 222 × 192 — 22.5% | 224 × 195 — 23.0% | 331 × 537 — 93.7% |
+| `qalon/kfqc-1443` | 222 × 192 — 22.5% | 224 × 195 — 23.0% | 331 × 538 — 93.8% |
+| `douri/kfqc-1443` | 225 × 178 — 21.0% | 223 × 177 — 20.8% | 338 × 546 — 97.3% |
+| `shubah/kfqc-1443` | 222 × 197 — 23.0% | 217 × 170 — 19.5% | 338 × 548 — 97.6% |
 
 Percentages are of the 345 × 550 box. Pages 1–2 also carry a `viewBox` with a
 non-zero negative origin (`-53.31 -198.48 345 550` in Ḥafṣ) where page 3 onwards
-starts at `0 0` — read the `viewBox`, never assume it.
+starts at `0 0`; `hafs/kfqc-1405` starts at `0 0` on every page. Read the `viewBox`, never
+assume it.
 
-So a render that fits the `viewBox` puts the opening spread in a box three quarters
+So a render that fits the `viewBox` puts the opening spread in a box about three quarters
 empty. If you are cropping or fitting a single page rather than laying out the full
 spread, measure it — the rendered `getBBox()`, or the union of that page's polygon
 bounding boxes — instead of trusting the declared box.
 
-## 4. hafs-1405
+## 4. Files for one surah
 
-`mushafs/hafs/1405` has the same JSON shape as the other muṣḥafs, with these
-differences.
+A page that holds ayahs of more than one surah also ships cut by surah:
+`600-surah101.svg` and `600-surah101.json`.
 
-| subject | `hafs/1405` |
-|---|---|
-| SVG | No `ayahPolygon` paths. Sections 1 and 2 apply to the JSON only. Draw the polygons over the page, in `viewBox` units. |
-| `viewBox` | `0 0 345 550` on every page, pages 1 and 2 too. |
-| pages 1 and 2 | One point list per ayah. A line is as wide as its text. Where an ayah's two pieces do not touch, the ring joins them with a line of no width. |
-| pages 3 to 604 | One subpath per line the ayah occupies. A line is tiled from margin to margin. Surah name and basmalah lines have no polygon. |
-| a numeral at the start of a line | It belongs to the ayah it numbers. That ayah's polygon takes the numeral's part of the line. |
-| `x`, `y` | The centre of the ayah marker. |
-| per-surah files | `NNN-surahS.json` holds the same list as `NNN.json`. There are no per-surah SVG files. |
-| `surah.json` `headerPosition` | The centre of the surah name, in `viewBox` units from the top. |
+- The SVG is the whole page with a smaller `viewBox`. The ink and the polygons of the other
+  surahs are still in the file, outside the box.
+- The JSON is the same list as `600.json`. Filter it by `surahNumber`.
+- A surah's name can stand at the foot of the page before its first ayah. That page gets no
+  file for the surah.
+- Which pages have such files depends on the print. Take the list from the CDN's
+  `manifest.json` or from the folder.
 
-The page and line breaks are not those of `hafs/kfqc`. Do not use the polygons of
-one with the pages of the other.
+`json/surah.json` gives, for each surah, its first page, its ayah count and `headerPosition`,
+the height of its name on the page. `json/markers.json` lists the centre of every ayah marker.
+
+## 5. Two prints of one riwāyah
+
+`hafs/kfqc-1441` and `hafs/kfqc-1405` hold the same text, but not the same line and page breaks.
+Take the pages and the polygons from the same folder.

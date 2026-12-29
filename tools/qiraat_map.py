@@ -33,6 +33,15 @@ MUSHAFS = {
     "douri":  ("abu-amr", "duri"),
 }
 
+# The folder of each print under mushafs/<riwayah>/.
+PRINTS = {
+    "hafs":   "kfqc-1441",
+    "shubah": "kfqc-1443",
+    "warsh":  "kfqc-1442",
+    "qalon":  "kfqc-1443",
+    "douri":  "kfqc-1443",
+}
+
 # Which counting madhhab a mushaf uses is a property of the printed edition, not
 # of the qiraa. qiraat.json hangs counting_system off the qiraa, which makes every
 # Abu Amr mushaf Basran. This King Fahd Al-Duri edition says otherwise in its own
@@ -129,7 +138,7 @@ if __name__ == "__main__":
     import sys
     repo = os.path.dirname(HERE)
     kufi = kufi_counts_from_surah_json(
-        os.path.join(repo, "mushafs", "hafs", "kfqc", "json", "surah.json"))
+        os.path.join(repo, "mushafs", "hafs", PRINTS["hafs"], "json", "surah.json"))
     print("Kufan reference: 114 surahs, %d ayat\n" % sum(kufi.values()))
     print("%-8s %-8s %-14s %8s %8s  %s" % ("mushaf", "qiraa", "counting", "derived", "stated", ""))
     ok = True

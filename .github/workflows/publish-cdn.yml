@@ -47,13 +47,18 @@ jobs:
 
           # a page: CORS must be present, and the bytes must match the manifest digest.
           # The Origin header is required — R2 only emits the CORS headers in response to one.
-          curl -fsS --compressed -H 'Origin: https://example.com' -o /tmp/p.svg -D /tmp/h "$base/hafs-kfqc/001.svg"
+          curl -fsS --compressed -H 'Origin: https://example.com' -o /tmp/p.svg -D /tmp/h "$base/hafs-kfqc-1441/001.svg"
           grep -qi '^access-control-allow-origin' /tmp/h || { echo "no CORS header"; exit 1; }
-          want=$(jq -r '.files[]|select(.name=="hafs-kfqc/001.svg")|.sha256' /tmp/m.json)
+          want=$(jq -r '.files[]|select(.name=="hafs-kfqc-1441/001.svg")|.sha256' /tmp/m.json)
           got=$(sha256sum /tmp/p.svg | cut -d' ' -f1)
-          [ "$want" = "$got" ] || { echo "hafs-kfqc/001.svg digest mismatch"; exit 1; }
+          [ "$want" = "$got" ] || { echo "hafs-kfqc-1441/001.svg digest mismatch"; exit 1; }
 
-          got=$(curl -fsS "https://cdn.quran.ws/svg/pages/latest.json" | jq -r .version)
+          # latest.json is cached for up to five minutes, so an old answer is asked again.
+          for i in $(seq 1 14); do
+            got=$(curl -fsS "https://cdn.quran.ws/svg/pages/latest.json" | jq -r .version)
+            [ "$got" = "$VERSION" ] && break
+            sleep 30
+          done
           [ "$got" = "$VERSION" ] || { echo "latest.json names '$got', expected '$VERSION'"; exit 1; }
 
           echo "$(jq '.files|length' /tmp/m.json) objects, digest and latest all ok"

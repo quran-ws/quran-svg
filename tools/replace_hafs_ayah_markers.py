@@ -11,6 +11,8 @@ from xml.etree import ElementTree as ET
 from fontTools.svgLib.path import parse_path
 from fontTools.pens.boundsPen import BoundsPen
 
+from qiraat_map import PRINTS
+
 
 SVG_NS = "http://www.w3.org/2000/svg"
 AYAH_NS = "https://quranpedia.net"
@@ -193,8 +195,8 @@ def main() -> None:
     import brotli
     total_pages = total_markers = compressed = 0
     for mushaf in args.mushafs:
-        svg_dir = args.mushaf_root / mushaf / "kfqc" / "svg"
-        br_dir = args.mushaf_root / mushaf / "kfqc" / "svg-br"
+        svg_dir = args.mushaf_root / mushaf / PRINTS[mushaf] / "svg"
+        br_dir = args.mushaf_root / mushaf / PRINTS[mushaf] / "svg-br"
         pages = sorted(svg_dir.glob("*.svg"))
         for page in pages:
             total_markers += replace_page(page, marker_path, args.page1_scale, args.page2_scale, args.rest_scale, marker_inner_transform)

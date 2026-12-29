@@ -22,8 +22,9 @@ page must be a fifteen-line grid). Treat a clean BREAK tier as "self-consistent"
 | `data/qiraat-ayah-map/` | vendored from [quranpedia/qiraat-ayah-map](https://github.com/quranpedia/qiraat-ayah-map) (MIT) — see `SOURCE.md` |
 
 `build_word_bundle_polygons.py` and `check_word_bundle_polygons.py` build and check the polygons
-of `hafs/1405` from its word bundle. The scripts above do not read that muṣḥaf: it has no
-`ayahPolygon` paths, and a numeral can stand at the start of a line.
+of `hafs/kfqc-1405` from its word bundle, and `pages_from_polygons.py` writes them into its pages
+with the marker positions and the per-surah files. The scripts above do not read that muṣḥaf,
+because a numeral there can stand at the start of a line.
 
 ## Ground truth
 
@@ -53,7 +54,7 @@ identities against; it is not an input to the build.
 
 ```sh
 python3 tools/qiraat_map.py                              # counting systems, self-checked
-python3 tools/audit_ayah_polygons.py                     # all five mushafs, pages 3-604
+python3 tools/audit_ayah_polygons.py                     # the five mushafs built here, pages 3-604
 python3 tools/audit_ayah_polygons.py --mushaf hafs --pages 294,545 --tier geometry
 python3 tools/build_ayah_polygons.py --dry-run           # report, write nothing
 python3 tools/build_ayah_polygons.py --mushaf warsh      # rewrite svg, json and svg.br

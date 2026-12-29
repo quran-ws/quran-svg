@@ -1,13 +1,13 @@
 #!/usr/bin/env bash
 # Publish one release of the mushaf page SVG to cdn.quran.ws/svg/pages/.
 #
-#   scripts/publish-cdn.sh v1.1.1               # download the release, stage, upload
-#   scripts/publish-cdn.sh v1.1.1 --stage-only  # build the tree and the manifest, upload nothing
+#   scripts/publish-cdn.sh v2.0.0               # download the release, stage, upload
+#   scripts/publish-cdn.sh v2.0.0 --stage-only  # build the tree and the manifest, upload nothing
 #
 # One object per page, because a reader wants one page and not a 121 MB archive:
 #
-#   svg/pages/v1.1.1/hafs-kfqc/001.svg     the artwork
-#   svg/pages/v1.1.1/hafs-kfqc/001.json    the ayah polygons for that page
+#   svg/pages/v2.0.0/hafs-kfqc-1441/001.svg     the artwork
+#   svg/pages/v2.0.0/hafs-kfqc-1441/001.json    the ayah polygons for that page
 #
 # Every mushaf the release carries is published, one folder per edition. A page that holds
 # two surahs also has a per-surah file beside it, and those travel with it.
@@ -51,8 +51,7 @@ echo "== $VERSION: $(echo "$EDITIONS" | wc -w | tr -d ' ') mushafs — $(echo $E
 echo "== fetching $VERSION"
 rm -rf "$STAGE" && mkdir -p "$SRC"
 for edition in $EDITIONS; do
-  # `hafs-kfqc` is riwayah `hafs`, print `kfqc`; the polygon layer sits under both.
-  riwayah="${edition%-*}"; print="${edition##*-}"
+  # `hafs-kfqc-1441` is riwayah `hafs`, print `kfqc-1441`.
   gh release download "$VERSION" --repo quran-ws/quran-svg --clobber -D "$STAGE" \
     -p "$edition-svg.zip" -p "$edition-json.zip" -p "$edition-json.zip.sha256"
   mkdir -p "$SRC/$edition"

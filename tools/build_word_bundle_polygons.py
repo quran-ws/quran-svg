@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Ayah polygons for a mushaf that ships as a quran-svg-elements word bundle (hafs-1405).
+"""Ayah polygons for a mushaf that ships as a quran-svg-elements word bundle (hafs/kfqc-1405).
 
     python3 tools/build_word_bundle_polygons.py BUNDLE_DIR OUT_DIR [--jobs 3]
 
 BUNDLE_DIR is the unpacked word bundle (pages/, index/). OUT_DIR gets NNN.json,
-NNN-surahS.json, markers.json and surah.json, in the form of mushafs/*/kfqc/json.
+NNN-surahS.json, markers.json and surah.json, in the form of mushafs/*/*/json.
 
 ``build_ayah_polygons.py`` reads only markers and ink. It cannot serve this mushaf: a numeral
 can stand at the start of a line whose words belong to the next ayah. The word bundle names
@@ -266,7 +266,7 @@ def main():
     ap.add_argument("out")
     ap.add_argument("--jobs", type=int, default=3)
     ap.add_argument("--names", default=os.path.join(os.path.dirname(__file__), "..",
-                    "mushafs", "hafs", "kfqc", "json", "surah.json"),
+                    "mushafs", "hafs", "kfqc-1441", "json", "surah.json"),
                     help="surah.json to take the surah names from")
     args = ap.parse_args()
     os.makedirs(args.out, exist_ok=True)

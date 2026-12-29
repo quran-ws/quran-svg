@@ -6,7 +6,7 @@ or one page. Three ways, cheapest first. Only the third needs `git` at all.
 ## One page
 
 ```sh
-curl -O https://raw.githubusercontent.com/quran-ws/quran-svg/main/mushafs/hafs/kfqc/svg/001.svg
+curl -O https://raw.githubusercontent.com/quran-ws/quran-svg/main/mushafs/hafs/kfqc-1441/svg/001.svg
 ```
 
 The path is `mushafs/<riwayah>/<print>/svg/<page>.svg`, zero-padded to three
@@ -33,7 +33,7 @@ Ask for one directory instead:
 
 ```sh
 git clone --depth 1 --filter=blob:none --sparse https://github.com/quran-ws/quran-svg.git
-cd quran-svg && git sparse-checkout set mushafs/hafs/kfqc
+cd quran-svg && git sparse-checkout set mushafs/hafs/kfqc-1441
 ```
 
 Measured on a home connection, 2026-09-12: **7 seconds**, 684 MB on disk — 194 MB
@@ -45,10 +45,10 @@ arrive.
 Narrow it further if you only want the compressed pages and the polygons:
 
 ```sh
-git sparse-checkout set mushafs/hafs/kfqc/svg-br mushafs/hafs/kfqc/json
+git sparse-checkout set mushafs/hafs/kfqc-1441/svg-br mushafs/hafs/kfqc-1441/json
 ```
 
-Add another muṣḥaf later with `git sparse-checkout add mushafs/warsh/kfqc` — it
+Add another muṣḥaf later with `git sparse-checkout add mushafs/warsh/kfqc-1442` — it
 fetches only the new directory.
 
 ## All of it
@@ -70,8 +70,8 @@ Every muṣḥaf has the same three directories under `mushafs/<riwayah>/<print>
 | `svg-br/` | the same pages, Brotli-compressed |
 | `json/` | the ayah polygon layer — [`FORMAT.md`](FORMAT.md) |
 
-Five riwāyāt ship: `douri`, `hafs`, `qalon`, `shubah`, `warsh`. Ḥafṣ has two
-prints, `kfqc` (1441H) and `1405` (the 1405H writing). Their page
+`<print>` is `kfqc-<year>`: the King Fahd Complex and the Hijri year of the
+edition. The [README](../README.md#mushafs) lists them all. Their page
 numbering is **not** interchangeable, and neither are their ayah numbers — an
 ayah's page in one is not its page in another. See
 [qiraat-ayah-map](https://github.com/quran-ws/qiraat-ayah-map).

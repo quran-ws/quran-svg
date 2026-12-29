@@ -29,6 +29,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 import brotli
 
+from qiraat_map import PRINTS
 from polygon_lib import (build_polygons, ink_mask, line_grid, markers, merge_rects,
                          path_d, read_page, recover_markers)
 
@@ -41,7 +42,7 @@ _ELEMENT = re.compile(r'<path class="ayahPolygon"[^>]*?/>')
 
 
 def paths(mushaf, page, stem=None):
-    base = os.path.join(ROOT, "mushafs", mushaf, "kfqc")
+    base = os.path.join(ROOT, "mushafs", mushaf, PRINTS[mushaf])
     stem = stem or "%03d" % page
     return (os.path.join(base, "svg", stem + ".svg"),
             os.path.join(base, "json", stem + ".json"),
@@ -50,7 +51,7 @@ def paths(mushaf, page, stem=None):
 
 def variants(mushaf, page):
     """The surah-specific crops of a page: same coordinate space, narrower viewBox."""
-    svg_dir = os.path.join(ROOT, "mushafs", mushaf, "kfqc", "svg")
+    svg_dir = os.path.join(ROOT, "mushafs", mushaf, PRINTS[mushaf], "svg")
     return sorted(f[:-4] for f in os.listdir(svg_dir)
                   if re.fullmatch(r"%03d-surah\d+\.svg" % page, f))
 
@@ -61,7 +62,7 @@ _MARKERS_JSON = {}
 def markers_json(mushaf):
     """markers.json grouped by page, loaded once."""
     if mushaf not in _MARKERS_JSON:
-        path = os.path.join(ROOT, "mushafs", mushaf, "kfqc", "json", "markers.json")
+        path = os.path.join(ROOT, "mushafs", mushaf, PRINTS[mushaf], "json", "markers.json")
         by_page = collections.defaultdict(list)
         if os.path.exists(path):
             with open(path, encoding="utf-8") as fh:
