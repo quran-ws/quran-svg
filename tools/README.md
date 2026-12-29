@@ -21,6 +21,10 @@ page must be a fifteen-line grid). Treat a clean BREAK tier as "self-consistent"
 | `build_ayah_polygons.py` | regenerates `svg/`, `json/` and `svg-br/` in place |
 | `data/qiraat-ayah-map/` | vendored from [quranpedia/qiraat-ayah-map](https://github.com/quranpedia/qiraat-ayah-map) (MIT) — see `SOURCE.md` |
 
+`build_word_bundle_polygons.py` and `check_word_bundle_polygons.py` build and check the polygons
+of `hafs/1405` from its word bundle. The scripts above do not read that muṣḥaf: it has no
+`ayahPolygon` paths, and a numeral can stand at the start of a line.
+
 ## Ground truth
 
 The ۝ end-of-ayah markers drawn in each page's `<g id="ayah_markers">` give, with no
