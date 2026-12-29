@@ -14,44 +14,26 @@ Use it when you want to display printed Mushaf pages in a website or application
 
 ## Mushafs
 
-| Mushaf | Riwayah | Print | Pages | Ayahs | Folder | Release and CDN name |
-|---|---|---|---|---|---|---|
-| Madinah Mushaf | Hafs from Asim | 1441H | 604 | 6,236 | [`mushafs/hafs/kfqc-1441`](mushafs/hafs/kfqc-1441) | `hafs-kfqc-1441` |
-| Madinah Mushaf | Hafs from Asim | 1405H | 604 | 6,236 | [`mushafs/hafs/kfqc-1405`](mushafs/hafs/kfqc-1405) | `hafs-kfqc-1405` |
-| Madinah Mushaf | Shubah from Asim | 1443H | 604 | 6,236 | [`mushafs/shubah/kfqc-1443`](mushafs/shubah/kfqc-1443) | `shubah-kfqc-1443` |
-| Madinah Mushaf | Warsh from Nafi | 1442H | 604 | 6,214 | [`mushafs/warsh/kfqc-1442`](mushafs/warsh/kfqc-1442) | `warsh-kfqc-1442` |
-| Madinah Mushaf | Qalun from Nafi | 1443H | 604 | 6,214 | [`mushafs/qalon/kfqc-1443`](mushafs/qalon/kfqc-1443) | `qalon-kfqc-1443` |
-| Madinah Mushaf | al-Duri from Abu Amr | 1443H | 604 | 6,218 | [`mushafs/douri/kfqc-1443`](mushafs/douri/kfqc-1443) | `douri-kfqc-1443` |
+| Madinah Mushaf | Print | Name |
+|---|---|---|
+| Hafs from Asim | 1441H | [`hafs-kfqc-1441`](mushafs/hafs/kfqc-1441) |
+| Hafs from Asim | 1405H | [`hafs-kfqc-1405`](mushafs/hafs/kfqc-1405) |
+| Shubah from Asim | 1443H | [`shubah-kfqc-1443`](mushafs/shubah/kfqc-1443) |
+| Warsh from Nafi | 1442H | [`warsh-kfqc-1442`](mushafs/warsh/kfqc-1442) |
+| Qalun from Nafi | 1443H | [`qalon-kfqc-1443`](mushafs/qalon/kfqc-1443) |
+| al-Duri from Abu Amr | 1443H | [`douri-kfqc-1443`](mushafs/douri/kfqc-1443) |
 
-A name is `<riwayah>-kfqc-<year>`: the riwayah, the King Fahd Glorious Quran Printing
-Complex, and the Hijri year of the edition. Every mushaf ships the same files in the same
-format, so code written for one works with the others:
-
-| | |
-|---|---|
-| `svg/001.svg` | a page, with one `ayahPolygon` path for each ayah |
-| `svg/106-surah4.svg` | one surah of a page that holds two or more |
-| `svg-br/` | the same SVG files, compressed with Brotli |
-| `json/001.json` | the ayahs of the page: surah, ayah, polygon, and the centre of the ayah marker |
-| `json/surah.json`, `json/markers.json` | the surahs and the ayah markers of the whole mushaf |
-
-Page and line breaks differ from one mushaf to another. Take the pages and the polygons from
-the same folder. [Where each mushaf came from and how it was made](docs/PROVENANCE.md).
+All mushafs have 604 pages and the same files in the same format.
 
 ## Get the files
 
 ```sh
-# one page and its ayahs, from the CDN
+# one page and its ayah positions
 curl -O https://cdn.quran.ws/svg/pages/v2.0.0/hafs-kfqc-1441/001.svg
 curl -O https://cdn.quran.ws/svg/pages/v2.0.0/hafs-kfqc-1441/001.json
-
-# one whole mushaf, from the release
-gh release download v2.0.0 -R quran-ws/quran-svg -p 'hafs-kfqc-1441-svg.zip' -p 'hafs-kfqc-1441-json.zip'
-
-# one whole mushaf with git, without the full history
-git clone --depth 1 --filter=blob:none --sparse https://github.com/quran-ws/quran-svg.git
-cd quran-svg && git sparse-checkout set mushafs/hafs/kfqc-1441
 ```
+
+Whole mushafs are in the [releases](https://github.com/quran-ws/quran-svg/releases/latest).
 
 ## Example
 
@@ -79,35 +61,13 @@ Show a page and select an ayah with a click. Change `mushaf` to any name in the 
 </script>
 ```
 
-## On the CDN
+## More
 
-Releases are mirrored to `cdn.quran.ws` under versioned URLs:
-
-```
-https://cdn.quran.ws/svg/pages/v2.0.0/manifest.json
-https://cdn.quran.ws/svg/pages/v2.0.0/<mushaf>/001.svg
-https://cdn.quran.ws/svg/pages/v2.0.0/<mushaf>/001.json
-```
-
-`manifest.json` lists each file with its size and sha256.
-`https://cdn.quran.ws/svg/pages/latest.json` names the current version. A version folder is
-written once and never changed, so every file is served `Cache-Control: immutable`. The CDN
-compresses with zstd, brotli or gzip for each client. The GitHub release is the canonical copy.
-
-Up to v1.2.0 the names had no year: `hafs-kfqc` is now `hafs-kfqc-1441`, `hafs-1405` is now
-`hafs-kfqc-1405`, and so on. The URLs of those versions still work.
+- [Getting the files](docs/GETTING-THE-FILES.md): CDN, releases, git
+- [Format](docs/FORMAT.md)
+- [Where each mushaf came from and how it was made](docs/PROVENANCE.md)
 
 ## Licence
 
-CC BY 4.0 for the metadata and the polygon layer, MIT for `tools/`. Attribution is waived for
-use inside a product. The terms of the publisher are in [`NOTICE.md`](NOTICE.md).
-
-## What is in here
-
-| | |
-|---|---|
-| `mushafs/` | the artwork and the ayah polygon layer, one directory per muṣḥaf |
-| `tools/` | how the polygon layer is built and audited |
-| `docs/` | [how the polygon layer ships](docs/FORMAT.md) — stacking order, the two `polygon` shapes, the opening spread · [getting the files](docs/GETTING-THE-FILES.md) — what to fetch, and what not to clone · [where the artwork came from](docs/PROVENANCE.md) — the source of each muṣḥaf and how it was made |
-
-Issues and pull requests are welcome here. Everything that is not about *changing* this repository is on the site.
+CC BY 4.0 for the metadata and the ayah positions, MIT for `tools/`. No attribution is needed
+inside a product. Terms of the publisher: [`NOTICE.md`](NOTICE.md).
