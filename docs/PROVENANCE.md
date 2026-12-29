@@ -75,8 +75,8 @@ matching riwāyah. Nobody has run a geometry diff on them.
 
 ## From a printed copy
 
-`hafs/kfqc-1405` is the Madinah mushaf in the writing of the 1405H edition. No vector files of it
-were published, so Quran.ws traced it:
+`hafs/kfqc-1405` is the Madinah mushaf in the writing of the 1405H edition. It is not
+among the page files in the bundles above, so Quran.ws traced it:
 
 1. a paper copy printed by the Complex in 1414H was scanned for this project;
 2. the outlines of the letters and marks were traced from the scan as curves, and faults of
