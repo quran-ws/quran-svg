@@ -102,8 +102,11 @@ python3 tools/check_word_bundle_polygons.py <unpacked word bundle> mushafs/hafs/
 python3 tools/pages_from_polygons.py <pages> mushafs/hafs/kfqc-1405/json <out> --prefix quran.ws:hafs-kfqc-1405-svg:v2.0.1:
 ```
 
-## What this file does not settle
+## The āyah count of the 1443H Dūrī
 
-`mushafs/douri/kfqc-1443/json/markers.json` is a flat list of **6218** entries, while
-`quran-text` measures the same riwāyah at **6217**. That disagreement is about the
-ayah layer, not the artwork, and is open — see issue #21.
+`mushafs/douri/kfqc-1443/json/markers.json` has **6218** entries, and that is the count on
+the pages of the 1443H printing. `quran-text` publishes the same count for this printing as
+`duri-kfgqpc-1443`. Its riwāyah file, `data/mushaf/duri.json`, has **6217**, because the
+Complex's text package follows the 1436H printing. The two printings differ at one place:
+the 1443H printing ends an āyah after «نذير» in al-Mulk 67:9, and the 1436H printing does not.
+See [quran-text, known issues §1](https://github.com/quran-ws/quran-text/blob/main/docs/known-issues.md).
