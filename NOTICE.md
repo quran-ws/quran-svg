@@ -23,10 +23,10 @@ under Islamic rulings.
 The mushaf pages are derived from the following publishers' editions. All rights in the
 original editions remain with their respective publishers.
 
-### 2.1 King Fahd Glorious Qur'an Printing Complex (KFQC) — مجمع الملك فهد لطباعة المصحف الشريف
-Covers: `hafs/kfqc-1441`, `hafs/kfqc-1405`, `warsh/kfqc-1442`, `qalon/kfqc-1443`, `douri/kfqc-1443`, `shubah/kfqc-1443`.
+### 2.1 King Fahd Glorious Qur'an Printing Complex (KFGQPC) — مجمع الملك فهد لطباعة المصحف الشريف
+Covers: `hafs/kfgqpc-1441`, `hafs/kfgqpc-1405`, `warsh/kfgqpc-1442`, `qalun/kfgqpc-1443`, `duri/kfgqpc-1443`, `shubah/kfgqpc-1443`.
 
-`hafs/kfqc-1405` is the 1405H writing of the calligrapher Uthman Taha. Its outlines are
+`hafs/kfgqpc-1405` is the 1405H writing of the calligrapher Uthman Taha. Its outlines are
 not the Complex's own files: Quran.ws traced them from a print scanned for this
 project. The page design and the writing belong to the Complex.
 
@@ -61,7 +61,7 @@ Source: <https://qurancomplex.gov.sa>.
 
 Free for **non‑commercial** use only; commercial use requires prior approval from the
 Libyan Ministry of Endowments (Awqāf). No such edition is published in this repository
-today — the five editions above are all KFQC — but the term is recorded here so it travels
+today — the five editions above are all KFGQPC — but the term is recorded here so it travels
 with the project if that artwork is ever added.
 
 ## 3. This repository's own contribution — CC BY 4.0, attribution waived in products
