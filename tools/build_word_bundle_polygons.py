@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Ayah polygons for a mushaf that ships as a quran-svg-elements word bundle (hafs/kfqc-1405).
+"""Ayah polygons for a mushaf that ships as a quran-svg-elements word bundle (hafs/kfgqpc-1405).
 
     python3 tools/build_word_bundle_polygons.py BUNDLE_DIR OUT_DIR [--jobs 3]
 
@@ -266,7 +266,7 @@ def main():
     ap.add_argument("out")
     ap.add_argument("--jobs", type=int, default=3)
     ap.add_argument("--names", default=os.path.join(os.path.dirname(__file__), "..",
-                    "mushafs", "hafs", "kfqc-1441", "json", "surah.json"),
+                    "mushafs", "hafs", "kfgqpc-1441", "json", "surah.json"),
                     help="surah.json to take the surah names from")
     args = ap.parse_args()
     os.makedirs(args.out, exist_ok=True)

@@ -12,12 +12,12 @@ That order is **not the same across muṣḥafs**:
 
 | Muṣḥaf | `ayahPolygon` paths | Painted | A click lands on |
 |---|---|---|---|
-| `hafs/kfqc-1441` | **after** the glyphs | on top | the polygon |
-| `hafs/kfqc-1405` | **after** the glyphs | on top | the polygon |
-| `warsh/kfqc-1442` | **before** the glyphs | beneath | the glyph |
-| `qalon/kfqc-1443` | **before** the glyphs | beneath | the glyph |
-| `douri/kfqc-1443` | **before** the glyphs | beneath | the glyph |
-| `shubah/kfqc-1443` | **before** the glyphs | beneath | the glyph |
+| `hafs/kfgqpc-1441` | **after** the glyphs | on top | the polygon |
+| `hafs/kfgqpc-1405` | **after** the glyphs | on top | the polygon |
+| `warsh/kfgqpc-1442` | **before** the glyphs | beneath | the glyph |
+| `qalun/kfgqpc-1443` | **before** the glyphs | beneath | the glyph |
+| `duri/kfgqpc-1443` | **before** the glyphs | beneath | the glyph |
+| `shubah/kfgqpc-1443` | **before** the glyphs | beneath | the glyph |
 
 It is unanimous within each muṣḥaf: no page is interleaved.
 
@@ -91,16 +91,16 @@ fifth to a third of it. Measured union of each page's ayah polygons:
 
 | Muṣḥaf | page 1 | page 2 | page 3 |
 |---|---|---|---|
-| `hafs/kfqc-1441` | 222 × 197 — 23.0% | 217 × 170 — 19.5% | 338 × 548 — 97.5% |
-| `hafs/kfqc-1405` | 238 × 237 — 29.8% | 225 × 204 — 24.2% | 344 × 508 — 92.2% |
-| `warsh/kfqc-1442` | 222 × 192 — 22.5% | 224 × 195 — 23.0% | 331 × 537 — 93.7% |
-| `qalon/kfqc-1443` | 222 × 192 — 22.5% | 224 × 195 — 23.0% | 331 × 538 — 93.8% |
-| `douri/kfqc-1443` | 225 × 178 — 21.0% | 223 × 177 — 20.8% | 338 × 546 — 97.3% |
-| `shubah/kfqc-1443` | 222 × 197 — 23.0% | 217 × 170 — 19.5% | 338 × 548 — 97.6% |
+| `hafs/kfgqpc-1441` | 222 × 197 — 23.0% | 217 × 170 — 19.5% | 338 × 548 — 97.5% |
+| `hafs/kfgqpc-1405` | 238 × 237 — 29.8% | 225 × 204 — 24.2% | 344 × 508 — 92.2% |
+| `warsh/kfgqpc-1442` | 222 × 192 — 22.5% | 224 × 195 — 23.0% | 331 × 537 — 93.7% |
+| `qalun/kfgqpc-1443` | 222 × 192 — 22.5% | 224 × 195 — 23.0% | 331 × 538 — 93.8% |
+| `duri/kfgqpc-1443` | 225 × 178 — 21.0% | 223 × 177 — 20.8% | 338 × 546 — 97.3% |
+| `shubah/kfgqpc-1443` | 222 × 197 — 23.0% | 217 × 170 — 19.5% | 338 × 548 — 97.6% |
 
 Percentages are of the 345 × 550 box. Pages 1–2 also carry a `viewBox` with a
 non-zero negative origin (`-53.31 -198.48 345 550` in Ḥafṣ) where page 3 onwards
-starts at `0 0`; `hafs/kfqc-1405` starts at `0 0` on every page. Read the `viewBox`, never
+starts at `0 0`; `hafs/kfgqpc-1405` starts at `0 0` on every page. Read the `viewBox`, never
 assume it.
 
 So a render that fits the `viewBox` puts the opening spread in a box about three quarters
@@ -126,5 +126,5 @@ the height of its name on the page. `json/markers.json` lists the centre of ever
 
 ## 5. Two prints of one riwāyah
 
-`hafs/kfqc-1441` and `hafs/kfqc-1405` hold the same text, but not the same line and page breaks.
+`hafs/kfgqpc-1441` and `hafs/kfgqpc-1405` hold the same text, but not the same line and page breaks.
 Take the pages and the polygons from the same folder.

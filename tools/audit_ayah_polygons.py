@@ -36,7 +36,7 @@ from polygon_lib import (EPS, INKCOL, Z, band_spans, build_polygons, ink_mask,
                          translation_fit)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-MUSHAFS = ("douri", "hafs", "qalon", "shubah", "warsh")
+MUSHAFS = ("duri", "hafs", "qalun", "shubah", "warsh")
 FIRST_PAGE, LAST_PAGE = 3, 604          # 1-2 are the ornate opening spread, hand-made
 
 IDENTITY_SIGS = ("COUNT", "GAP", "DUP", "SURAHJSON", "IDSEQ")
@@ -48,7 +48,7 @@ TIERS = {"identity": IDENTITY_SIGS, "marker": MARKER_SIGS,
          "geometry": GEOMETRY_SIGS, "files": FILE_SIGS}
 
 
-LINES_PER_PAGE = 15      # every full-size KFQC page is a fifteen-line grid
+LINES_PER_PAGE = 15      # every full-size KFGQPC page is a fifteen-line grid
 META_TOL = 8.0           # ayah:x/ayah:y drift: worst measured 7.35; a line band is ~36
 
 _AYAH_ATTRS = re.compile(r'ayah:x="([-\d.]+)" ayah:y="([-\d.]+)"')

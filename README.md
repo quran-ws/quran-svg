@@ -16,12 +16,12 @@ Use it when you want to display printed Mushaf pages in a website or application
 
 | Madinah Mushaf | Print | Name |
 |---|---|---|
-| Hafs from Asim | 1441H | [`hafs-kfqc-1441`](mushafs/hafs/kfqc-1441) |
-| Hafs from Asim | 1405H | [`hafs-kfqc-1405`](mushafs/hafs/kfqc-1405) |
-| Shubah from Asim | 1443H | [`shubah-kfqc-1443`](mushafs/shubah/kfqc-1443) |
-| Warsh from Nafi | 1442H | [`warsh-kfqc-1442`](mushafs/warsh/kfqc-1442) |
-| Qalun from Nafi | 1443H | [`qalon-kfqc-1443`](mushafs/qalon/kfqc-1443) |
-| al-Duri from Abu Amr | 1443H | [`douri-kfqc-1443`](mushafs/douri/kfqc-1443) |
+| Hafs from Asim | 1441H | [`hafs-kfgqpc-1441`](mushafs/hafs/kfgqpc-1441) |
+| Hafs from Asim | 1405H | [`hafs-kfgqpc-1405`](mushafs/hafs/kfgqpc-1405) |
+| Shubah from Asim | 1443H | [`shubah-kfgqpc-1443`](mushafs/shubah/kfgqpc-1443) |
+| Warsh from Nafi | 1442H | [`warsh-kfgqpc-1442`](mushafs/warsh/kfgqpc-1442) |
+| Qalun from Nafi | 1443H | [`qalun-kfgqpc-1443`](mushafs/qalun/kfgqpc-1443) |
+| al-Duri from Abu Amr | 1443H | [`duri-kfgqpc-1443`](mushafs/duri/kfgqpc-1443) |
 
 All mushafs have 604 pages and the same files in the same format.
 
@@ -29,8 +29,8 @@ All mushafs have 604 pages and the same files in the same format.
 
 ```sh
 # one page and its ayah positions
-curl -O https://cdn.quran.ws/svg/pages/v2.0.1/hafs-kfqc-1441/001.svg
-curl -O https://cdn.quran.ws/svg/pages/v2.0.1/hafs-kfqc-1441/001.json
+curl -O https://cdn.quran.ws/svg/pages/v3.0.0/hafs-kfgqpc-1441/001.svg
+curl -O https://cdn.quran.ws/svg/pages/v3.0.0/hafs-kfgqpc-1441/001.json
 ```
 
 Whole mushafs are in the [releases](https://github.com/quran-ws/quran-svg/releases/latest).
@@ -47,8 +47,8 @@ Show a page and select an ayah with a click. Change `mushaf` to any name in the 
   .ayahPolygon.on { fill: #d6ad64; fill-opacity: .35 }
 </style>
 <script type="module">
-  const mushaf = 'hafs-kfqc-1441', page = '003'
-  const base = `https://cdn.quran.ws/svg/pages/v2.0.1/${mushaf}`
+  const mushaf = 'hafs-kfgqpc-1441', page = '003'
+  const base = `https://cdn.quran.ws/svg/pages/v3.0.0/${mushaf}`
   const box = document.querySelector('#page')
   box.innerHTML = await (await fetch(`${base}/${page}.svg`)).text()
   box.addEventListener('click', (event) => {

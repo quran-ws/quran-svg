@@ -47,11 +47,11 @@ jobs:
 
           # a page: CORS must be present, and the bytes must match the manifest digest.
           # The Origin header is required — R2 only emits the CORS headers in response to one.
-          curl -fsS --compressed -H 'Origin: https://example.com' -o /tmp/p.svg -D /tmp/h "$base/hafs-kfqc-1441/001.svg"
+          curl -fsS --compressed -H 'Origin: https://example.com' -o /tmp/p.svg -D /tmp/h "$base/hafs-kfgqpc-1441/001.svg"
           grep -qi '^access-control-allow-origin' /tmp/h || { echo "no CORS header"; exit 1; }
-          want=$(jq -r '.files[]|select(.name=="hafs-kfqc-1441/001.svg")|.sha256' /tmp/m.json)
+          want=$(jq -r '.files[]|select(.name=="hafs-kfgqpc-1441/001.svg")|.sha256' /tmp/m.json)
           got=$(sha256sum /tmp/p.svg | cut -d' ' -f1)
-          [ "$want" = "$got" ] || { echo "hafs-kfqc-1441/001.svg digest mismatch"; exit 1; }
+          [ "$want" = "$got" ] || { echo "hafs-kfgqpc-1441/001.svg digest mismatch"; exit 1; }
 
           # latest.json is cached for up to five minutes, so an old answer is asked again.
           for i in $(seq 1 14); do

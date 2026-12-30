@@ -22,7 +22,7 @@ This changes page artwork, not just hit-regions, so it is a separate script from
 
 Usage:
     python3 tools/draw_missing_rosettes.py --dry-run
-    python3 tools/draw_missing_rosettes.py --mushaf qalon
+    python3 tools/draw_missing_rosettes.py --mushaf qalun
 """
 
 import argparse
@@ -42,7 +42,7 @@ from polygon_lib import (INKCOL, Z, ink_mask, line_grid, markers, read_page, rec
                          translation_fit, viewbox)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-MUSHAFS = ("douri", "hafs", "qalon", "shubah", "warsh")
+MUSHAFS = ("duri", "hafs", "qalun", "shubah", "warsh")
 FIRST_PAGE, LAST_PAGE = 3, 604
 BROTLI_QUALITY = 11
 
