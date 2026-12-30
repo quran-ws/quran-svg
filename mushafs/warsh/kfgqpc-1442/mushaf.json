@@ -1,0 +1,23 @@
+{
+  "id": "warsh-kfgqpc-1442",
+  "name_en": "Madinah Mushaf, 1442H, Warsh from Nafi",
+  "name_ar": "مصحف المدينة النبوية لعام 1442هـ، برواية ورش عن نافع",
+  "riwayah": "warsh",
+  "qiraah": "nafi",
+  "publisher": "kfgqpc",
+  "publisher_name_en": "King Fahd Glorious Qur'an Printing Complex",
+  "publisher_name_ar": "مجمع الملك فهد لطباعة المصحف الشريف",
+  "year_hijri": 1442,
+  "year_basis": "The year of the Complex's Digital Mushaf files.",
+  "calligrapher": "Uthman Taha",
+  "page_count": 604,
+  "ayah_count": 6214,
+  "counting_system": "madani-last",
+  "source": "Made by Quran.ws from the Digital Mushaf files (1442H) of the King Fahd Glorious Qur'an Printing Complex.",
+  "text": "https://cdn.quran.ws/text/v1.0.0/mushafs/warsh-kfgqpc-1442.json",
+  "author": "Quran.ws",
+  "repository": "https://github.com/quran-ws/quran-svg",
+  "license": "CC-BY-4.0",
+  "rights": "CC BY 4.0 covers the work of Quran.ws. The page artwork and the Quranic text are the King Fahd Glorious Qur'an Printing Complex's and are not licensed by it. See the notice.",
+  "notice": "https://github.com/quran-ws/quran-svg/blob/main/NOTICE.md"
+}
