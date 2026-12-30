@@ -65,9 +65,9 @@ not to read from it.
 Releases are mirrored to `cdn.quran.ws` under versioned URLs:
 
 ```
-https://cdn.quran.ws/svg/pages/v2.0.0/manifest.json
-https://cdn.quran.ws/svg/pages/v2.0.0/<mushaf>/001.svg
-https://cdn.quran.ws/svg/pages/v2.0.0/<mushaf>/001.json
+https://cdn.quran.ws/svg/pages/v2.0.1/manifest.json
+https://cdn.quran.ws/svg/pages/v2.0.1/<mushaf>/001.svg
+https://cdn.quran.ws/svg/pages/v2.0.1/<mushaf>/001.json
 ```
 
 `manifest.json` lists each file with its size and sha256.

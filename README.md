@@ -29,8 +29,8 @@ All mushafs have 604 pages and the same files in the same format.
 
 ```sh
 # one page and its ayah positions
-curl -O https://cdn.quran.ws/svg/pages/v2.0.0/hafs-kfqc-1441/001.svg
-curl -O https://cdn.quran.ws/svg/pages/v2.0.0/hafs-kfqc-1441/001.json
+curl -O https://cdn.quran.ws/svg/pages/v2.0.1/hafs-kfqc-1441/001.svg
+curl -O https://cdn.quran.ws/svg/pages/v2.0.1/hafs-kfqc-1441/001.json
 ```
 
 Whole mushafs are in the [releases](https://github.com/quran-ws/quran-svg/releases/latest).
@@ -48,7 +48,7 @@ Show a page and select an ayah with a click. Change `mushaf` to any name in the 
 </style>
 <script type="module">
   const mushaf = 'hafs-kfqc-1441', page = '003'
-  const base = `https://cdn.quran.ws/svg/pages/v2.0.0/${mushaf}`
+  const base = `https://cdn.quran.ws/svg/pages/v2.0.1/${mushaf}`
   const box = document.querySelector('#page')
   box.innerHTML = await (await fetch(`${base}/${page}.svg`)).text()
   box.addEventListener('click', (event) => {
