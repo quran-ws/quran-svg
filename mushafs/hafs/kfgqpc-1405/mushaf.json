@@ -1,7 +1,7 @@
 {
   "id": "hafs-kfgqpc-1405",
   "name_en": "Madinah Mushaf, 1405H writing, Hafs from Asim",
-  "name_ar": "مصحف المدينة بكتابة 1405هـ، برواية حفص عن عاصم",
+  "name_ar": "مصحف المدينة النبوية بكتابة 1405هـ، برواية حفص عن عاصم",
   "riwayah": "hafs",
   "qiraah": "asim",
   "publisher": "kfgqpc",
@@ -9,6 +9,7 @@
   "publisher_name_ar": "مجمع الملك فهد لطباعة المصحف الشريف",
   "year_hijri": 1405,
   "year_basis": "The writing was approved in 1405H; the copy traced here was printed in 1414H.",
+  "copy_printed_year_hijri": 1414,
   "calligrapher": "Uthman Taha",
   "page_count": 604,
   "ayah_count": 6236,
@@ -18,5 +19,6 @@
   "author": "Quran.ws",
   "repository": "https://github.com/quran-ws/quran-svg",
   "license": "CC-BY-4.0",
+  "rights": "CC BY 4.0 covers the work of Quran.ws. The page artwork and the Quranic text are the King Fahd Glorious Qur'an Printing Complex's and are not licensed by it. See the notice.",
   "notice": "https://github.com/quran-ws/quran-svg/blob/main/NOTICE.md"
 }

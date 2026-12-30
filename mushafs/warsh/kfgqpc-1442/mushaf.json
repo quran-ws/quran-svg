@@ -1,7 +1,7 @@
 {
   "id": "warsh-kfgqpc-1442",
   "name_en": "Madinah Mushaf, 1442H, Warsh from Nafi",
-  "name_ar": "مصحف المدينة لعام 1442هـ، برواية ورش عن نافع",
+  "name_ar": "مصحف المدينة النبوية لعام 1442هـ، برواية ورش عن نافع",
   "riwayah": "warsh",
   "qiraah": "nafi",
   "publisher": "kfgqpc",
@@ -18,5 +18,6 @@
   "author": "Quran.ws",
   "repository": "https://github.com/quran-ws/quran-svg",
   "license": "CC-BY-4.0",
+  "rights": "CC BY 4.0 covers the work of Quran.ws. The page artwork and the Quranic text are the King Fahd Glorious Qur'an Printing Complex's and are not licensed by it. See the notice.",
   "notice": "https://github.com/quran-ws/quran-svg/blob/main/NOTICE.md"
 }

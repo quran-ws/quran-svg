@@ -7,10 +7,16 @@
 Three archives for each mushaf, each with its .sha256: <mushaf>-svg.zip, <mushaf>-svg-br.zip and
 <mushaf>-json.zip. Every archive says which mushaf and which version it holds: mushaf.json for
 programs and ABOUT.txt for people. The pages are read from git, so an archive holds what is
-committed and nothing else, and a page stamped with the name of another mushaf stops the build. The same commit gives the same bytes.
+committed and nothing else. The same commit gives the same bytes. The build stops, and leaves no
+archive of that mushaf, when a page has the stamp of another mushaf, when a .svg.br is not its .svg,
+or when pages are missing. Archives of an earlier build are removed first.
+
+Needs: python3 with `brotli`.
 """
 import argparse, hashlib, json, re, subprocess, sys, zipfile
 from pathlib import Path
+
+import brotli
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "dist" / "release"
@@ -53,6 +59,10 @@ def main():
         sys.exit(f"{args.version!r} is not a version such as v3.0.0")
     files = git("ls-tree", "-r", "--name-only", "HEAD", "mushafs").decode().split("\n")
     OUT.mkdir(parents=True, exist_ok=True)
+    for old in OUT.glob(f"{args.only or '*'}-*"):
+        if re.search(r"-(svg|svg-br|json)\.zip(\.sha256|\.part)?$", old.name):
+            old.unlink()
+    built = 0
     for record in sorted(f for f in files if f.endswith("/mushaf.json")):
         home = record[:-len("mushaf.json")]
         mushaf = json.loads(next(read([record]))[1])
@@ -61,13 +71,16 @@ def main():
         if args.only and args.only != mushaf["id"]:
             continue
         mushaf["version"] = args.version
+        built += 1
+        digests, done = {}, []
         for kind in ("svg", "svg-br", "json"):
             pages = sorted(f for f in files if f.startswith(f"{home}{kind}/"))
             main_pages = [p for p in pages if re.fullmatch(r"\d{3}\.\S+", p.rsplit("/", 1)[1])]
             if len(main_pages) != mushaf["page_count"]:
                 sys.exit(f"{home}{kind}: {len(main_pages)} pages, not {mushaf['page_count']}")
             name = f"{mushaf['id']}-{kind}.zip"
-            with zipfile.ZipFile(OUT / name, "w") as z:
+            part = OUT / f"{name}.part"
+            with zipfile.ZipFile(part, "w") as z:
                 def add(path, data, method=zipfile.ZIP_DEFLATED):
                     info = zipfile.ZipInfo(path, (1980, 1, 1, 0, 0, 0))
                     info.compress_type, info.external_attr = method, 0o644 << 16
@@ -76,14 +89,28 @@ def main():
                 add("mushaf.json", json.dumps(mushaf, ensure_ascii=False, indent=2) + "\n")
                 for i in range(0, len(pages), 100):
                     for path, data in read(pages[i:i + 100]):
-                        if kind == "svg" and (stamp := STAMP.search(data)) \
-                                and not stamp[1].startswith(f"quran.ws:{mushaf['id']}-svg:v".encode()):
-                            sys.exit(f"{path} is stamped {stamp[1].decode()}, not {mushaf['id']}")
+                        if kind != "json" and re.search(r"\.svg(\.br)?$", path):
+                            svg = brotli.decompress(data) if kind == "svg-br" else data
+                            stamp = STAMP.search(svg)
+                            if stamp and not stamp[1].startswith(f"quran.ws:{mushaf['id']}-svg:v".encode()):
+                                part.unlink()
+                                sys.exit(f"{path} is stamped {stamp[1].decode()}, not {mushaf['id']}")
+                            page, digest = path.rsplit("/", 1)[1].removesuffix(".br"), hashlib.sha256(svg).digest()
+                            if digests.setdefault(page, digest) != digest or (kind == "svg-br" and page not in seen):
+                                part.unlink()
+                                sys.exit(f"{path} is not the same page as its .svg")
                         short = path[len(home):] if kind != "json" else path.rsplit("/", 1)[1]
                         add(short, data, zipfile.ZIP_STORED if kind == "svg-br" else zipfile.ZIP_DEFLATED)
+            if kind == "svg":
+                seen = set(digests)
+            done.append((name, part, len(pages)))
+        for name, part, count in done:
+            part.rename(OUT / name)
             digest = hashlib.sha256((OUT / name).read_bytes()).hexdigest()
             (OUT / f"{name}.sha256").write_text(f"{digest}  {name}\n")
-            print(f"{name}  {len(pages)} files, {(OUT / name).stat().st_size / 1e6:.1f} MB")
+            print(f"{name}  {count} files, {(OUT / name).stat().st_size / 1e6:.1f} MB")
+    if not built:
+        sys.exit(f"no mushaf is named {args.only}")
 
 
 if __name__ == "__main__":
