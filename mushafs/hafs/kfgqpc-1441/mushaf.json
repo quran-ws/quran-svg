@@ -1,0 +1,22 @@
+{
+  "id": "hafs-kfgqpc-1441",
+  "name_en": "Madinah Mushaf, 1441H, Hafs from Asim",
+  "name_ar": "مصحف المدينة لعام 1441هـ، برواية حفص عن عاصم",
+  "riwayah": "hafs",
+  "qiraah": "asim",
+  "publisher": "kfgqpc",
+  "publisher_name_en": "King Fahd Glorious Qur'an Printing Complex",
+  "publisher_name_ar": "مجمع الملك فهد لطباعة المصحف الشريف",
+  "year_hijri": 1441,
+  "year_basis": "The year of the Complex's Digital Mushaf files.",
+  "calligrapher": "Uthman Taha",
+  "page_count": 604,
+  "ayah_count": 6236,
+  "counting_system": "kufi",
+  "source": "Made by Quran.ws from the Digital Mushaf files (1441H) of the King Fahd Glorious Qur'an Printing Complex.",
+  "text": "https://cdn.quran.ws/text/v1.0.0/mushafs/hafs-kfgqpc-1441.json",
+  "author": "Quran.ws",
+  "repository": "https://github.com/quran-ws/quran-svg",
+  "license": "CC-BY-4.0",
+  "notice": "https://github.com/quran-ws/quran-svg/blob/main/NOTICE.md"
+}

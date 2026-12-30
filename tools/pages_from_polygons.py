@@ -8,9 +8,9 @@ Reads the pages and the polygon JSON of one mushaf and writes, without touching 
 * one `NNN-surahS.svg` per surah on a page that holds ayahs of more than one surah: the same
   page with a `viewBox` cut in the blank space above the next surah's name.
 
-hafs/kfqc-1405 is built this way: build_word_bundle_polygons.py writes the JSON, then
+hafs/kfgqpc-1405 is built this way: build_word_bundle_polygons.py writes the JSON, then
 
-    python3 tools/pages_from_polygons.py <pages> mushafs/hafs/kfqc-1405/json <out> --prefix quran.ws:hafs-kfqc-1405-svg:v2.0.0:
+    python3 tools/pages_from_polygons.py <pages> mushafs/hafs/kfgqpc-1405/json <out> --prefix quran.ws:hafs-kfgqpc-1405-svg:v2.0.0:
 
 Needs `rsvg-convert` on PATH, plus `numpy` and `Pillow`.
 """

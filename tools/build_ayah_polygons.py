@@ -34,7 +34,7 @@ from polygon_lib import (build_polygons, ink_mask, line_grid, markers, merge_rec
                          path_d, read_page, recover_markers)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-MUSHAFS = ("douri", "hafs", "qalon", "shubah", "warsh")
+MUSHAFS = ("duri", "hafs", "qalun", "shubah", "warsh")
 FIRST_PAGE, LAST_PAGE = 3, 604
 BROTLI_QUALITY = 11        # what the shipped .svg.br files were produced with
 

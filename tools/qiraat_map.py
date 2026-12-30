@@ -29,17 +29,17 @@ MUSHAFS = {
     "hafs":   ("asim",    "hafs"),
     "shubah": ("asim",    "shuba"),
     "warsh":  ("nafi",    "warsh"),
-    "qalon":  ("nafi",    "qalun"),
-    "douri":  ("abu-amr", "duri"),
+    "qalun":  ("nafi",    "qalun"),
+    "duri":  ("abu-amr", "duri"),
 }
 
 # The folder of each print under mushafs/<riwayah>/.
 PRINTS = {
-    "hafs":   "kfqc-1441",
-    "shubah": "kfqc-1443",
-    "warsh":  "kfqc-1442",
-    "qalon":  "kfqc-1443",
-    "douri":  "kfqc-1443",
+    "hafs":   "kfgqpc-1441",
+    "shubah": "kfgqpc-1443",
+    "warsh":  "kfgqpc-1442",
+    "qalun":  "kfgqpc-1443",
+    "duri":  "kfgqpc-1443",
 }
 
 # Which counting madhhab a mushaf uses is a property of the printed edition, not
@@ -54,7 +54,7 @@ PRINTS = {
 # out of them. See quranpedia/qiraat-ayah-map#10. They are reported rather than
 # hidden, because nobody has settled them yet.
 COUNTING_OVERRIDE = {
-    "douri": ("madani-first",
+    "duri": ("madani-first",
               "the King Fahd al-Duri edition declares the First Madinan count in its colophon"),
 }
 

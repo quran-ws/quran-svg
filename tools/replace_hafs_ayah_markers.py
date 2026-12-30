@@ -72,18 +72,18 @@ def marker_element(
         wrapper.append(number)
         return wrapper
     x0, y0, x1, y1 = DOURI_BOUNDS
-    douri_cx = (x0 + x1) / 2
-    douri_cy = (y0 + y1) / 2
+    duri_cx = (x0 + x1) / 2
+    duri_cy = (y0 + y1) / 2
     sx = 0.65 * 2164.0 / (x1 - x0)
     sy = 0.65 * 2834.0 / (y1 - y0)
 
     # Outer marker transform follows the page's existing Y inversion. The
     # positive local shift places the Douri inner space on the number center.
-    inner_shift = marker_scale * sy * (INNER_SPACE_Y - douri_cy)
+    inner_shift = marker_scale * sy * (INNER_SPACE_Y - duri_cy)
     marker_center_y = center_y - inner_shift
     inner = (
         f"matrix({sx:.8f} 0 0 {-sy:.8f} "
-        f"{-sx * douri_cx:.8f} {sy * douri_cy:.8f})"
+        f"{-sx * duri_cx:.8f} {sy * duri_cy:.8f})"
     )
     wrapper = ET.Element(f"{{{SVG_NS}}}g", {"class": "ayah-mark"})
     mark = ET.SubElement(
@@ -175,8 +175,8 @@ def replace_page(
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--mushaf-root", type=Path, default=Path("mushafs"))
-    parser.add_argument("--mushafs", nargs="+", default=["hafs", "douri", "qalon", "shubah"])
-    parser.add_argument("--douri-svg", type=Path, default=Path("tools/ayah-marker-u06dd.svg"))
+    parser.add_argument("--mushafs", nargs="+", default=["hafs", "duri", "qalun", "shubah"])
+    parser.add_argument("--duri-svg", type=Path, default=Path("tools/ayah-marker-u06dd.svg"))
     parser.add_argument("--marker-svg", type=Path)
     parser.add_argument("--marker-inner-transform")
     parser.add_argument("--page1-scale", type=float, default=0.007)
@@ -184,7 +184,7 @@ def main() -> None:
     parser.add_argument("--rest-scale", type=float, default=0.009)
     args = parser.parse_args()
 
-    marker_svg = args.marker_svg or args.douri_svg
+    marker_svg = args.marker_svg or args.duri_svg
     marker_root = ET.parse(marker_svg).getroot()
     marker_node = next(node for node in marker_root.iter() if node.tag.endswith("path"))
     marker_path = marker_node.attrib["d"]

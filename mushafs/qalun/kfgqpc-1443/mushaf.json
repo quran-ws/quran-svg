@@ -1,0 +1,22 @@
+{
+  "id": "qalun-kfgqpc-1443",
+  "name_en": "Madinah Mushaf, 1443H, Qalun from Nafi",
+  "name_ar": "مصحف المدينة لعام 1443هـ، برواية قالون عن نافع",
+  "riwayah": "qalun",
+  "qiraah": "nafi",
+  "publisher": "kfgqpc",
+  "publisher_name_en": "King Fahd Glorious Qur'an Printing Complex",
+  "publisher_name_ar": "مجمع الملك فهد لطباعة المصحف الشريف",
+  "year_hijri": 1443,
+  "year_basis": "The year of the Complex's Digital Mushaf files.",
+  "calligrapher": "Uthman Taha",
+  "page_count": 604,
+  "ayah_count": 6214,
+  "counting_system": "madani-last",
+  "source": "Made by Quran.ws from the Digital Mushaf files (1443H) of the King Fahd Glorious Qur'an Printing Complex.",
+  "text": "https://cdn.quran.ws/text/v1.0.0/mushafs/qalun-kfgqpc-1443.json",
+  "author": "Quran.ws",
+  "repository": "https://github.com/quran-ws/quran-svg",
+  "license": "CC-BY-4.0",
+  "notice": "https://github.com/quran-ws/quran-svg/blob/main/NOTICE.md"
+}

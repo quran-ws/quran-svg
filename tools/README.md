@@ -22,7 +22,7 @@ page must be a fifteen-line grid). Treat a clean BREAK tier as "self-consistent"
 | `data/qiraat-ayah-map/` | vendored from [quranpedia/qiraat-ayah-map](https://github.com/quranpedia/qiraat-ayah-map) (MIT) — see `SOURCE.md` |
 
 `build_word_bundle_polygons.py` and `check_word_bundle_polygons.py` build and check the polygons
-of `hafs/kfqc-1405` from its word bundle, and `pages_from_polygons.py` writes them into its pages
+of `hafs/kfgqpc-1405` from its word bundle, and `pages_from_polygons.py` writes them into its pages
 with the marker positions and the per-surah files. The scripts above do not read that muṣḥaf,
 because a numeral there can stand at the start of a line.
 
