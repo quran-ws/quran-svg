@@ -80,7 +80,9 @@ among the page files in the bundles above, so Quran.ws traced it:
 
 1. a paper copy printed by the Complex in 1414H was scanned for this project;
 2. the outlines of the letters and marks were traced from the scan as curves, and faults of
-   the print, such as ink spread and broken edges, were repaired;
+   the print, such as ink spread, broken edges and filled openings, were repaired; 2.0.1 repairs
+   996 more signs that ink had filled, such as hamzahs, shaddahs and dots, each drawn after a
+   sound sign of the same print;
 3. each word was tied to its text in [quran-text](https://github.com/quran-ws/quran-text), and
    the letters and signs on the page were checked against that text;
 4. the ayah markers were redrawn, and the page frame and the frames around surah names were
@@ -97,7 +99,7 @@ The polygons are built, checked and written into the pages with:
 ```sh
 python3 tools/build_word_bundle_polygons.py <unpacked word bundle> mushafs/hafs/kfqc-1405/json
 python3 tools/check_word_bundle_polygons.py <unpacked word bundle> mushafs/hafs/kfqc-1405/json --self-test
-python3 tools/pages_from_polygons.py <pages> mushafs/hafs/kfqc-1405/json <out> --prefix quran.ws:hafs-kfqc-1405-svg:v2.0.0:
+python3 tools/pages_from_polygons.py <pages> mushafs/hafs/kfqc-1405/json <out> --prefix quran.ws:hafs-kfqc-1405-svg:v2.0.1:
 ```
 
 ## What this file does not settle
