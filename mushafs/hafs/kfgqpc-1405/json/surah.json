@@ -21,7 +21,7 @@
     },
     {
         "ayahCount": 200,
-        "headerPosition": 42.177,
+        "headerPosition": 42.09,
         "juzNumber": 3,
         "nameArabic": "آل عمران",
         "nameEnglish": "Aal 'Imran",
@@ -31,7 +31,7 @@
     },
     {
         "ayahCount": 176,
-        "headerPosition": 511.355,
+        "headerPosition": 511.301,
         "juzNumber": 4,
         "nameArabic": "النساء",
         "nameEnglish": "An-Nisa",
@@ -41,7 +41,7 @@
     },
     {
         "ayahCount": 120,
-        "headerPosition": 211.982,
+        "headerPosition": 211.221,
         "juzNumber": 6,
         "nameArabic": "المائدة",
         "nameEnglish": "Al-Ma'ida",
@@ -51,7 +51,7 @@
     },
     {
         "ayahCount": 165,
-        "headerPosition": 41.591,
+        "headerPosition": 41.906,
         "juzNumber": 7,
         "nameArabic": "الأنعام",
         "nameEnglish": "Al-An'am",
@@ -61,7 +61,7 @@
     },
     {
         "ayahCount": 206,
-        "headerPosition": 41.029,
+        "headerPosition": 41.964,
         "juzNumber": 8,
         "nameArabic": "الأعراف",
         "nameEnglish": "Al-A'raf",
@@ -71,7 +71,7 @@
     },
     {
         "ayahCount": 75,
-        "headerPosition": 41.121,
+        "headerPosition": 41.61,
         "juzNumber": 9,
         "nameArabic": "الأنفال",
         "nameEnglish": "Al-Anfal",
@@ -81,7 +81,7 @@
     },
     {
         "ayahCount": 129,
-        "headerPosition": 41.823,
+        "headerPosition": 41.236,
         "juzNumber": 10,
         "nameArabic": "التوبة",
         "nameEnglish": "At-Tawba",
@@ -91,7 +91,7 @@
     },
     {
         "ayahCount": 109,
-        "headerPosition": 509.906,
+        "headerPosition": 510.232,
         "juzNumber": 11,
         "nameArabic": "يونس",
         "nameEnglish": "Yunus",
@@ -101,7 +101,7 @@
     },
     {
         "ayahCount": 123,
-        "headerPosition": 245.399,
+        "headerPosition": 244.703,
         "juzNumber": 11,
         "nameArabic": "هود",
         "nameEnglish": "Hud",
@@ -111,7 +111,7 @@
     },
     {
         "ayahCount": 111,
-        "headerPosition": 315.405,
+        "headerPosition": 315.448,
         "juzNumber": 12,
         "nameArabic": "يوسف",
         "nameEnglish": "Yusuf",
@@ -121,7 +121,7 @@
     },
     {
         "ayahCount": 43,
-        "headerPosition": 42.382,
+        "headerPosition": 42.393,
         "juzNumber": 13,
         "nameArabic": "الرعد",
         "nameEnglish": "Ar-Ra'd",
@@ -131,7 +131,7 @@
     },
     {
         "ayahCount": 52,
-        "headerPosition": 110.997,
+        "headerPosition": 109.823,
         "juzNumber": 13,
         "nameArabic": "ابراهيم",
         "nameEnglish": "Ibrahim",
@@ -141,7 +141,7 @@
     },
     {
         "ayahCount": 99,
-        "headerPosition": 43.392,
+        "headerPosition": 42.707,
         "juzNumber": 14,
         "nameArabic": "الحجر",
         "nameEnglish": "Al-Hijr",
@@ -151,7 +151,7 @@
     },
     {
         "ayahCount": 128,
-        "headerPosition": 245.623,
+        "headerPosition": 246.014,
         "juzNumber": 14,
         "nameArabic": "النحل",
         "nameEnglish": "An-Nahl",
@@ -161,7 +161,7 @@
     },
     {
         "ayahCount": 111,
-        "headerPosition": 42.496,
+        "headerPosition": 41.757,
         "juzNumber": 15,
         "nameArabic": "الإسراء",
         "nameEnglish": "Al-Israa",
@@ -171,7 +171,7 @@
     },
     {
         "ayahCount": 110,
-        "headerPosition": 346.952,
+        "headerPosition": 345.397,
         "juzNumber": 15,
         "nameArabic": "الكهف",
         "nameEnglish": "Al-Kahf",
@@ -181,7 +181,7 @@
     },
     {
         "ayahCount": 98,
-        "headerPosition": 41.978,
+        "headerPosition": 42.25,
         "juzNumber": 16,
         "nameArabic": "مريم",
         "nameEnglish": "Maryam",
@@ -191,7 +191,7 @@
     },
     {
         "ayahCount": 135,
-        "headerPosition": 181.535,
+        "headerPosition": 180.948,
         "juzNumber": 16,
         "nameArabic": "طه",
         "nameEnglish": "Ta-Ha",
@@ -201,7 +201,7 @@
     },
     {
         "ayahCount": 112,
-        "headerPosition": 42.103,
+        "headerPosition": 42.679,
         "juzNumber": 17,
         "nameArabic": "الأنبياء",
         "nameEnglish": "Al-Anbiya",
@@ -211,7 +211,7 @@
     },
     {
         "ayahCount": 78,
-        "headerPosition": 511.2,
+        "headerPosition": 510.972,
         "juzNumber": 17,
         "nameArabic": "الحج",
         "nameEnglish": "Al-Hajj",
@@ -221,7 +221,7 @@
     },
     {
         "ayahCount": 118,
-        "headerPosition": 511.128,
+        "headerPosition": 510.747,
         "juzNumber": 18,
         "nameArabic": "المؤمنون",
         "nameEnglish": "Al-Mu'minun",
@@ -231,7 +231,7 @@
     },
     {
         "ayahCount": 64,
-        "headerPosition": 510.925,
+        "headerPosition": 511.077,
         "juzNumber": 18,
         "nameArabic": "النور",
         "nameEnglish": "An-Nur",
@@ -241,7 +241,7 @@
     },
     {
         "ayahCount": 77,
-        "headerPosition": 384.5,
+        "headerPosition": 384.098,
         "juzNumber": 18,
         "nameArabic": "الفرقان",
         "nameEnglish": "Al-Furqan",
@@ -251,7 +251,7 @@
     },
     {
         "ayahCount": 227,
-        "headerPosition": 510.413,
+        "headerPosition": 509.695,
         "juzNumber": 19,
         "nameArabic": "الشعراء",
         "nameEnglish": "Ash-Shu'ara",
@@ -261,7 +261,7 @@
     },
     {
         "ayahCount": 93,
-        "headerPosition": 510.718,
+        "headerPosition": 510.751,
         "juzNumber": 19,
         "nameArabic": "النمل",
         "nameEnglish": "An-Naml",
@@ -271,7 +271,7 @@
     },
     {
         "ayahCount": 88,
-        "headerPosition": 280.789,
+        "headerPosition": 280.267,
         "juzNumber": 20,
         "nameArabic": "القصص",
         "nameEnglish": "Al-Qasas",
@@ -281,7 +281,7 @@
     },
     {
         "ayahCount": 69,
-        "headerPosition": 278.612,
+        "headerPosition": 278.449,
         "juzNumber": 20,
         "nameArabic": "العنكبوت",
         "nameEnglish": "Al-'Ankabut",
@@ -291,7 +291,7 @@
     },
     {
         "ayahCount": 60,
-        "headerPosition": 349.508,
+        "headerPosition": 348.725,
         "juzNumber": 21,
         "nameArabic": "الروم",
         "nameEnglish": "Ar-Rum",
@@ -301,7 +301,7 @@
     },
     {
         "ayahCount": 34,
-        "headerPosition": 42.111,
+        "headerPosition": 42.328,
         "juzNumber": 21,
         "nameArabic": "لقمان",
         "nameEnglish": "Luqman",
@@ -311,7 +311,7 @@
     },
     {
         "ayahCount": 30,
-        "headerPosition": 510.669,
+        "headerPosition": 509.984,
         "juzNumber": 21,
         "nameArabic": "السجدة",
         "nameEnglish": "As-Sajda",
@@ -321,7 +321,7 @@
     },
     {
         "ayahCount": 73,
-        "headerPosition": 509.554,
+        "headerPosition": 510.13,
         "juzNumber": 21,
         "nameArabic": "الأحزاب",
         "nameEnglish": "Al-Ahzab",
@@ -331,7 +331,7 @@
     },
     {
         "ayahCount": 54,
-        "headerPosition": 43.335,
+        "headerPosition": 42.356,
         "juzNumber": 22,
         "nameArabic": "سبإ",
         "nameEnglish": "Saba",
@@ -341,7 +341,7 @@
     },
     {
         "ayahCount": 45,
-        "headerPosition": 281.613,
+        "headerPosition": 281.896,
         "juzNumber": 22,
         "nameArabic": "فاطر",
         "nameEnglish": "Fatir",
@@ -351,7 +351,7 @@
     },
     {
         "ayahCount": 83,
-        "headerPosition": 146.685,
+        "headerPosition": 146.848,
         "juzNumber": 22,
         "nameArabic": "يس",
         "nameEnglish": "Ya-Sin",
@@ -361,7 +361,7 @@
     },
     {
         "ayahCount": 182,
-        "headerPosition": 510.199,
+        "headerPosition": 510.645,
         "juzNumber": 23,
         "nameArabic": "الصافات",
         "nameEnglish": "As-Saffat",
@@ -371,7 +371,7 @@
     },
     {
         "ayahCount": 88,
-        "headerPosition": 510.169,
+        "headerPosition": 510.593,
         "juzNumber": 23,
         "nameArabic": "ص",
         "nameEnglish": "Saad",
@@ -381,7 +381,7 @@
     },
     {
         "ayahCount": 75,
-        "headerPosition": 144.752,
+        "headerPosition": 144.926,
         "juzNumber": 23,
         "nameArabic": "الزمر",
         "nameEnglish": "Az-Zumar",
@@ -391,7 +391,7 @@
     },
     {
         "ayahCount": 85,
-        "headerPosition": 115.0,
+        "headerPosition": 113.76,
         "juzNumber": 24,
         "nameArabic": "غافر",
         "nameEnglish": "Al-Ghafir",
@@ -401,7 +401,7 @@
     },
     {
         "ayahCount": 54,
-        "headerPosition": 42.242,
+        "headerPosition": 41.698,
         "juzNumber": 24,
         "nameArabic": "فصلت",
         "nameEnglish": "Fussilat",
@@ -411,7 +411,7 @@
     },
     {
         "ayahCount": 53,
-        "headerPosition": 42.543,
+        "headerPosition": 42.304,
         "juzNumber": 25,
         "nameArabic": "الشورى",
         "nameEnglish": "Ash-Shura",
@@ -421,7 +421,7 @@
     },
     {
         "ayahCount": 89,
-        "headerPosition": 180.858,
+        "headerPosition": 180.097,
         "juzNumber": 25,
         "nameArabic": "الزخرف",
         "nameEnglish": "Az-Zukhruf",
@@ -431,7 +431,7 @@
     },
     {
         "ayahCount": 59,
-        "headerPosition": 42.457,
+        "headerPosition": 42.185,
         "juzNumber": 25,
         "nameArabic": "الدخان",
         "nameEnglish": "Ad-Dukhan",
@@ -441,7 +441,7 @@
     },
     {
         "ayahCount": 37,
-        "headerPosition": 510.109,
+        "headerPosition": 510.12,
         "juzNumber": 25,
         "nameArabic": "الجاثية",
         "nameEnglish": "Al-Jathiya",
@@ -451,7 +451,7 @@
     },
     {
         "ayahCount": 35,
-        "headerPosition": 245.358,
+        "headerPosition": 245.325,
         "juzNumber": 26,
         "nameArabic": "الأحقاف",
         "nameEnglish": "Al-Ahqaf",
@@ -461,7 +461,7 @@
     },
     {
         "ayahCount": 38,
-        "headerPosition": 510.721,
+        "headerPosition": 511.036,
         "juzNumber": 26,
         "nameArabic": "محمد",
         "nameEnglish": "Muhammad",
@@ -471,7 +471,7 @@
     },
     {
         "ayahCount": 29,
-        "headerPosition": 41.872,
+        "headerPosition": 41.6,
         "juzNumber": 26,
         "nameArabic": "الفتح",
         "nameEnglish": "Al-Fath",
@@ -481,7 +481,7 @@
     },
     {
         "ayahCount": 18,
-        "headerPosition": 247.788,
+        "headerPosition": 248.016,
         "juzNumber": 26,
         "nameArabic": "الحجرات",
         "nameEnglish": "Al-Hujurat",
@@ -491,7 +491,7 @@
     },
     {
         "ayahCount": 45,
-        "headerPosition": 42.062,
+        "headerPosition": 43.399,
         "juzNumber": 26,
         "nameArabic": "ق",
         "nameEnglish": "Qaf",
@@ -501,7 +501,7 @@
     },
     {
         "ayahCount": 60,
-        "headerPosition": 414.866,
+        "headerPosition": 414.366,
         "juzNumber": 26,
         "nameArabic": "الذاريات",
         "nameEnglish": "Adh-Dhariyat",
@@ -511,7 +511,7 @@
     },
     {
         "ayahCount": 49,
-        "headerPosition": 282.021,
+        "headerPosition": 281.499,
         "juzNumber": 27,
         "nameArabic": "الطور",
         "nameEnglish": "At-Tur",
@@ -521,7 +521,7 @@
     },
     {
         "ayahCount": 62,
-        "headerPosition": 510.406,
+        "headerPosition": 510.852,
         "juzNumber": 27,
         "nameArabic": "النجم",
         "nameEnglish": "An-Najm",
@@ -531,7 +531,7 @@
     },
     {
         "ayahCount": 55,
-        "headerPosition": 317.188,
+        "headerPosition": 315.514,
         "juzNumber": 27,
         "nameArabic": "القمر",
         "nameEnglish": "Al-Qamar",
@@ -541,7 +541,7 @@
     },
     {
         "ayahCount": 78,
-        "headerPosition": 182.367,
+        "headerPosition": 182.095,
         "juzNumber": 27,
         "nameArabic": "الرحمن",
         "nameEnglish": "Ar-Rahman",
@@ -551,7 +551,7 @@
     },
     {
         "ayahCount": 96,
-        "headerPosition": 247.34,
+        "headerPosition": 247.786,
         "juzNumber": 27,
         "nameArabic": "الواقعة",
         "nameEnglish": "Al-Waqi'a",
@@ -561,7 +561,7 @@
     },
     {
         "ayahCount": 29,
-        "headerPosition": 383.473,
+        "headerPosition": 383.669,
         "juzNumber": 27,
         "nameArabic": "الحديد",
         "nameEnglish": "Al-Hadid",
@@ -571,7 +571,7 @@
     },
     {
         "ayahCount": 22,
-        "headerPosition": 42.457,
+        "headerPosition": 42.37,
         "juzNumber": 28,
         "nameArabic": "المجادلة",
         "nameEnglish": "Al-Mujadila",
@@ -581,7 +581,7 @@
     },
     {
         "ayahCount": 24,
-        "headerPosition": 246.011,
+        "headerPosition": 245.935,
         "juzNumber": 28,
         "nameArabic": "الحشر",
         "nameEnglish": "Al-Hashr",
@@ -591,7 +591,7 @@
     },
     {
         "ayahCount": 13,
-        "headerPosition": 510.633,
+        "headerPosition": 510.535,
         "juzNumber": 28,
         "nameArabic": "الممتحنة",
         "nameEnglish": "Al-Mumtahana",
@@ -601,7 +601,7 @@
     },
     {
         "ayahCount": 14,
-        "headerPosition": 245.644,
+        "headerPosition": 245.427,
         "juzNumber": 28,
         "nameArabic": "الصف",
         "nameEnglish": "As-Saf",
@@ -611,7 +611,7 @@
     },
     {
         "ayahCount": 11,
-        "headerPosition": 42.325,
+        "headerPosition": 42.271,
         "juzNumber": 28,
         "nameArabic": "الجمعة",
         "nameEnglish": "Al-Jumu'a",
@@ -621,7 +621,7 @@
     },
     {
         "ayahCount": 11,
-        "headerPosition": 245.119,
+        "headerPosition": 245.608,
         "juzNumber": 28,
         "nameArabic": "المنافقون",
         "nameEnglish": "Al-Munafiqun",
@@ -631,7 +631,7 @@
     },
     {
         "ayahCount": 18,
-        "headerPosition": 510.468,
+        "headerPosition": 512.012,
         "juzNumber": 28,
         "nameArabic": "التغابن",
         "nameEnglish": "At-Taghabun",
@@ -641,7 +641,7 @@
     },
     {
         "ayahCount": 12,
-        "headerPosition": 510.401,
+        "headerPosition": 510.064,
         "juzNumber": 28,
         "nameArabic": "الطلاق",
         "nameEnglish": "At-Talaq",
@@ -651,7 +651,7 @@
     },
     {
         "ayahCount": 12,
-        "headerPosition": 43.555,
+        "headerPosition": 42.957,
         "juzNumber": 28,
         "nameArabic": "التحريم",
         "nameEnglish": "At-Tahrim",
@@ -661,7 +661,7 @@
     },
     {
         "ayahCount": 30,
-        "headerPosition": 42.378,
+        "headerPosition": 42.791,
         "juzNumber": 29,
         "nameArabic": "الملك",
         "nameEnglish": "Al-Mulk",
@@ -671,7 +671,7 @@
     },
     {
         "ayahCount": 52,
-        "headerPosition": 214.074,
+        "headerPosition": 214.02,
         "juzNumber": 29,
         "nameArabic": "القلم",
         "nameEnglish": "Al-Qalam",
@@ -681,7 +681,7 @@
     },
     {
         "ayahCount": 52,
-        "headerPosition": 314.951,
+        "headerPosition": 315.712,
         "juzNumber": 29,
         "nameArabic": "الحاقة",
         "nameEnglish": "Al-Haqqa",
@@ -691,7 +691,7 @@
     },
     {
         "ayahCount": 44,
-        "headerPosition": 316.374,
+        "headerPosition": 316.591,
         "juzNumber": 29,
         "nameArabic": "المعارج",
         "nameEnglish": "Al-Ma'arij",
@@ -701,7 +701,7 @@
     },
     {
         "ayahCount": 28,
-        "headerPosition": 179.958,
+        "headerPosition": 180.11,
         "juzNumber": 29,
         "nameArabic": "نوح",
         "nameEnglish": "Nuh",
@@ -711,7 +711,7 @@
     },
     {
         "ayahCount": 28,
-        "headerPosition": 42.656,
+        "headerPosition": 42.939,
         "juzNumber": 29,
         "nameArabic": "الجن",
         "nameEnglish": "Al-Jinn",
@@ -721,7 +721,7 @@
     },
     {
         "ayahCount": 20,
-        "headerPosition": 42.434,
+        "headerPosition": 42.097,
         "juzNumber": 29,
         "nameArabic": "المزمل",
         "nameEnglish": "Al-Muzzamil",
@@ -731,7 +731,7 @@
     },
     {
         "ayahCount": 56,
-        "headerPosition": 279.752,
+        "headerPosition": 280.883,
         "juzNumber": 29,
         "nameArabic": "المدثر",
         "nameEnglish": "Al-Mudathir",
@@ -741,7 +741,7 @@
     },
     {
         "ayahCount": 40,
-        "headerPosition": 212.512,
+        "headerPosition": 211.577,
         "juzNumber": 29,
         "nameArabic": "القيامة",
         "nameEnglish": "Al-Qiyama",
@@ -751,7 +751,7 @@
     },
     {
         "ayahCount": 31,
-        "headerPosition": 315.312,
+        "headerPosition": 315.214,
         "juzNumber": 29,
         "nameArabic": "الانسان",
         "nameEnglish": "Al-Insan",
@@ -761,7 +761,7 @@
     },
     {
         "ayahCount": 50,
-        "headerPosition": 247.159,
+        "headerPosition": 247.235,
         "juzNumber": 29,
         "nameArabic": "المرسلات",
         "nameEnglish": "Al-Mursalat",
@@ -771,7 +771,7 @@
     },
     {
         "ayahCount": 40,
-        "headerPosition": 43.334,
+        "headerPosition": 43.758,
         "juzNumber": 30,
         "nameArabic": "النبإ",
         "nameEnglish": "An-Naba",
@@ -781,7 +781,7 @@
     },
     {
         "ayahCount": 46,
-        "headerPosition": 278.769,
+        "headerPosition": 279.063,
         "juzNumber": 30,
         "nameArabic": "النازعات",
         "nameEnglish": "An-Nazi'at",
@@ -791,7 +791,7 @@
     },
     {
         "ayahCount": 42,
-        "headerPosition": 510.386,
+        "headerPosition": 510.484,
         "juzNumber": 30,
         "nameArabic": "عبس",
         "nameEnglish": "Abasa",
@@ -801,7 +801,7 @@
     },
     {
         "ayahCount": 29,
-        "headerPosition": 41.511,
+        "headerPosition": 42.587,
         "juzNumber": 30,
         "nameArabic": "التكوير",
         "nameEnglish": "At-Takwir",
@@ -811,7 +811,7 @@
     },
     {
         "ayahCount": 19,
-        "headerPosition": 510.73,
+        "headerPosition": 510.697,
         "juzNumber": 30,
         "nameArabic": "الإنفطار",
         "nameEnglish": "Al-Infitar",
@@ -821,7 +821,7 @@
     },
     {
         "ayahCount": 36,
-        "headerPosition": 379.609,
+        "headerPosition": 380.066,
         "juzNumber": 30,
         "nameArabic": "المطففين",
         "nameEnglish": "Al-Mutafifin",
@@ -831,7 +831,7 @@
     },
     {
         "ayahCount": 25,
-        "headerPosition": 77.331,
+        "headerPosition": 77.451,
         "juzNumber": 30,
         "nameArabic": "الإنشقاق",
         "nameEnglish": "Al-Inshiqaq",
@@ -841,7 +841,7 @@
     },
     {
         "ayahCount": 22,
-        "headerPosition": 42.375,
+        "headerPosition": 42.56,
         "juzNumber": 30,
         "nameArabic": "البروج",
         "nameEnglish": "Al-Buruj",
@@ -851,7 +851,7 @@
     },
     {
         "ayahCount": 17,
-        "headerPosition": 510.064,
+        "headerPosition": 510.292,
         "juzNumber": 30,
         "nameArabic": "الطارق",
         "nameEnglish": "At-Tariq",
@@ -861,7 +861,7 @@
     },
     {
         "ayahCount": 19,
-        "headerPosition": 279.564,
+        "headerPosition": 280.901,
         "juzNumber": 30,
         "nameArabic": "الأعلى",
         "nameEnglish": "Al-A'la",
@@ -881,7 +881,7 @@
     },
     {
         "ayahCount": 30,
-        "headerPosition": 43.44,
+        "headerPosition": 42.374,
         "juzNumber": 30,
         "nameArabic": "الفجر",
         "nameEnglish": "Al-Fajr",
@@ -891,7 +891,7 @@
     },
     {
         "ayahCount": 20,
-        "headerPosition": 140.593,
+        "headerPosition": 142.191,
         "juzNumber": 30,
         "nameArabic": "البلد",
         "nameEnglish": "Al-Balad",
@@ -901,7 +901,7 @@
     },
     {
         "ayahCount": 15,
-        "headerPosition": 509.659,
+        "headerPosition": 510.203,
         "juzNumber": 30,
         "nameArabic": "الشمس",
         "nameEnglish": "Ash-Shams",
@@ -911,7 +911,7 @@
     },
     {
         "ayahCount": 21,
-        "headerPosition": 317.915,
+        "headerPosition": 318.296,
         "juzNumber": 30,
         "nameArabic": "الليل",
         "nameEnglish": "Al-Layl",
@@ -921,7 +921,7 @@
     },
     {
         "ayahCount": 11,
-        "headerPosition": 147.382,
+        "headerPosition": 146.577,
         "juzNumber": 30,
         "nameArabic": "الضحى",
         "nameEnglish": "Ad-Dhuhaa",
@@ -931,7 +931,7 @@
     },
     {
         "ayahCount": 8,
-        "headerPosition": 382.913,
+        "headerPosition": 383.283,
         "juzNumber": 30,
         "nameArabic": "الشرح",
         "nameEnglish": "Ash-Sharh",
@@ -941,7 +941,7 @@
     },
     {
         "ayahCount": 8,
-        "headerPosition": 43.993,
+        "headerPosition": 43.069,
         "juzNumber": 30,
         "nameArabic": "التين",
         "nameEnglish": "At-Tin",
@@ -951,7 +951,7 @@
     },
     {
         "ayahCount": 19,
-        "headerPosition": 248.435,
+        "headerPosition": 248.381,
         "juzNumber": 30,
         "nameArabic": "العلق",
         "nameEnglish": "Al-'Alaq",
@@ -961,7 +961,7 @@
     },
     {
         "ayahCount": 5,
-        "headerPosition": 43.042,
+        "headerPosition": 42.357,
         "juzNumber": 30,
         "nameArabic": "القدر",
         "nameEnglish": "Al-Qadr",
@@ -971,7 +971,7 @@
     },
     {
         "ayahCount": 8,
-        "headerPosition": 215.334,
+        "headerPosition": 215.291,
         "juzNumber": 30,
         "nameArabic": "البينة",
         "nameEnglish": "Al-Bayyina",
@@ -981,7 +981,7 @@
     },
     {
         "ayahCount": 8,
-        "headerPosition": 110.935,
+        "headerPosition": 110.837,
         "juzNumber": 30,
         "nameArabic": "الزلزلة",
         "nameEnglish": "Az-Zalzala",
@@ -991,7 +991,7 @@
     },
     {
         "ayahCount": 11,
-        "headerPosition": 346.282,
+        "headerPosition": 345.684,
         "juzNumber": 30,
         "nameArabic": "العاديات",
         "nameEnglish": "Al-'Adiyat",
@@ -1001,7 +1001,7 @@
     },
     {
         "ayahCount": 11,
-        "headerPosition": 77.856,
+        "headerPosition": 77.834,
         "juzNumber": 30,
         "nameArabic": "القارعة",
         "nameEnglish": "Al-Qari'a",
@@ -1011,7 +1011,7 @@
     },
     {
         "ayahCount": 8,
-        "headerPosition": 343.872,
+        "headerPosition": 344.166,
         "juzNumber": 30,
         "nameArabic": "التكاثر",
         "nameEnglish": "At-Takathur",
@@ -1021,7 +1021,7 @@
     },
     {
         "ayahCount": 3,
-        "headerPosition": 42.649,
+        "headerPosition": 42.736,
         "juzNumber": 30,
         "nameArabic": "العصر",
         "nameEnglish": "Al-'Asr",
@@ -1031,7 +1031,7 @@
     },
     {
         "ayahCount": 9,
-        "headerPosition": 180.532,
+        "headerPosition": 180.804,
         "juzNumber": 30,
         "nameArabic": "الهمزة",
         "nameEnglish": "Al-Humaza",
@@ -1041,7 +1041,7 @@
     },
     {
         "ayahCount": 5,
-        "headerPosition": 384.398,
+        "headerPosition": 384.931,
         "juzNumber": 30,
         "nameArabic": "الفيل",
         "nameEnglish": "Al-Fil",
@@ -1051,7 +1051,7 @@
     },
     {
         "ayahCount": 4,
-        "headerPosition": 43.206,
+        "headerPosition": 42.608,
         "juzNumber": 30,
         "nameArabic": "قريش",
         "nameEnglish": "Quraysh",
@@ -1061,7 +1061,7 @@
     },
     {
         "ayahCount": 7,
-        "headerPosition": 217.608,
+        "headerPosition": 216.716,
         "juzNumber": 30,
         "nameArabic": "الماعون",
         "nameEnglish": "Al-Ma'un",
@@ -1071,7 +1071,7 @@
     },
     {
         "ayahCount": 3,
-        "headerPosition": 419.208,
+        "headerPosition": 419.491,
         "juzNumber": 30,
         "nameArabic": "الكوثر",
         "nameEnglish": "Al-Kawthar",
@@ -1081,7 +1081,7 @@
     },
     {
         "ayahCount": 6,
-        "headerPosition": 43.24,
+        "headerPosition": 42.859,
         "juzNumber": 30,
         "nameArabic": "الكافرون",
         "nameEnglish": "Al-Kafirun",
@@ -1091,7 +1091,7 @@
     },
     {
         "ayahCount": 3,
-        "headerPosition": 211.152,
+        "headerPosition": 210.935,
         "juzNumber": 30,
         "nameArabic": "النصر",
         "nameEnglish": "An-Nasr",
@@ -1101,7 +1101,7 @@
     },
     {
         "ayahCount": 5,
-        "headerPosition": 381.314,
+        "headerPosition": 381.542,
         "juzNumber": 30,
         "nameArabic": "المسد",
         "nameEnglish": "Al-Masad",
@@ -1111,7 +1111,7 @@
     },
     {
         "ayahCount": 4,
-        "headerPosition": 42.526,
+        "headerPosition": 41.961,
         "juzNumber": 30,
         "nameArabic": "الإخلاص",
         "nameEnglish": "Al-Ikhlas",
@@ -1121,7 +1121,7 @@
     },
     {
         "ayahCount": 5,
-        "headerPosition": 181.19,
+        "headerPosition": 180.918,
         "juzNumber": 30,
         "nameArabic": "الفلق",
         "nameEnglish": "Al-Falaq",
@@ -1131,7 +1131,7 @@
     },
     {
         "ayahCount": 6,
-        "headerPosition": 350.64,
+        "headerPosition": 350.042,
         "juzNumber": 30,
         "nameArabic": "الناس",
         "nameEnglish": "An-Nas",

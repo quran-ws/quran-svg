@@ -102,6 +102,16 @@ python3 tools/check_word_bundle_polygons.py <unpacked word bundle> mushafs/hafs/
 python3 tools/pages_from_polygons.py <pages> mushafs/hafs/kfgqpc-1405/json <out> --prefix quran.ws:hafs-kfgqpc-1405-svg:v3.0.0:
 ```
 
+In v3.0.1 three things were redrawn to agree with the print, on the pages of v3.0.0:
+
+- the ayah markers of pages 3 to 604 have one of the two sizes of the print, and 3,698 of them move
+  to its place, 4 of them only as far as there is room. 138 whose place could not be settled stay where they were;
+- the names of surahs 3 to 114 have the size and place of the print. The names on pages 1 and 2
+  keep theirs, so the names come in two sizes, as in the print;
+- the 1,257 small waws have new outlines.
+
+The ayah polygons are those of v3.0.0.
+
 ## The āyah count of the 1443H Dūrī
 
 `mushafs/duri/kfgqpc-1443/json/markers.json` has **6218** entries, and that is the count on
